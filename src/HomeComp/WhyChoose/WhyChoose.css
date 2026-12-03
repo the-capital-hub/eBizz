@@ -1,0 +1,542 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap');
+
+.ebiz-why-section {
+  --ebiz-navy: #071b36;
+  --ebiz-gold: #dca92f;
+  --ebiz-gold-dark: #a97712;
+  --ebiz-cream: #fff5df;
+
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: 25px 0;
+  color: var(--ebiz-navy);
+  background: #f8f7f3;
+  font-family: 'DM Sans', sans-serif;
+}
+
+.ebiz-why-bg {
+  position: absolute;
+  inset: 0;
+  z-index: -3;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(255,255,255,.50),
+      rgba(255,255,255,.78) 48%,
+      rgba(255,255,255,.48)
+    ),
+    url('/images/home/why-choose-office-bg.webp')
+    center center / cover no-repeat;
+}
+
+.ebiz-why-section::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  background: radial-gradient(
+    ellipse at 50% 58%,
+    rgba(255,255,255,.12),
+    transparent 60%
+  );
+  pointer-events: none;
+}
+
+.ebiz-why-container {
+  width: min(1500px, calc(100% - 70px));
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+
+/* Decorative corners */
+
+.ebiz-corner {
+  position: absolute;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.ebiz-corner-top {
+  top: -205px;
+  left: -140px;
+  width: 490px;
+  height: 330px;
+  border-radius: 0 0 100% 0;
+  background: var(--ebiz-navy);
+  border-bottom: 17px solid var(--ebiz-gold);
+  transform: rotate(-8deg);
+  box-shadow: 0 5px 15px rgba(7,27,54,.12);
+}
+
+.ebiz-corner-bottom {
+  right: -140px;
+  bottom: -210px;
+  width: 490px;
+  height: 330px;
+  border-radius: 100% 0 0 0;
+  background: var(--ebiz-navy);
+  border-top: 17px solid var(--ebiz-gold);
+  transform: rotate(-8deg);
+  box-shadow: 0 -5px 15px rgba(7,27,54,.12);
+}
+
+/* Heading */
+
+.ebiz-why-heading {
+  max-width: 1100px;
+  margin: 0 auto 32px;
+  text-align: center;
+}
+
+.ebiz-why-label {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 17px;
+  margin-bottom: 17px;
+}
+
+.ebiz-why-label span {
+  width: 62px;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    var(--ebiz-gold)
+  );
+}
+
+.ebiz-why-label span:last-child {
+  transform: rotate(180deg);
+}
+
+.ebiz-why-label strong {
+  display: inline-block;
+  padding: 9px 28px;
+  border: 1px solid #e6c778;
+  border-radius: 40px;
+  background: rgba(255,255,255,.96);
+  color: var(--ebiz-navy);
+  box-shadow: 0 4px 13px rgba(135,100,20,.12);
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.ebiz-why-title {
+  margin: 0 0 13px;
+  color: var(--ebiz-navy);
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(34px, 4.1vw, 57px);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -.9px;
+}
+
+.ebiz-why-title em {
+  color: #bd8616;
+  font-style: italic;
+}
+
+.ebiz-why-description {
+  max-width: 900px;
+  margin: 0 auto;
+  color: #53565d;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* Three-column showcase */
+
+.ebiz-why-layout {
+  display: grid;
+  grid-template-columns:
+    minmax(0, 1fr)
+    minmax(350px, 1.18fr)
+    minmax(0, 1fr);
+  gap: 23px;
+  align-items: center;
+  min-height: 450px;
+}
+
+.ebiz-why-column {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Benefit cards */
+
+.ebiz-benefit-card {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  min-height: 132px;
+  padding: 17px 20px;
+  overflow: hidden;
+  border: 1px solid rgba(218,169,47,.72);
+  border-radius: 26px;
+  background: rgba(255,255,255,.96);
+  box-shadow:
+    0 8px 22px rgba(26,35,48,.07),
+    inset 0 1px 0 rgba(255,255,255,.95);
+  transition:
+    transform .35s ease,
+    box-shadow .35s ease,
+    border-color .35s ease;
+}
+
+.ebiz-left-cards .ebiz-benefit-card {
+  border-radius: 25px 42px 42px 25px;
+}
+
+.ebiz-right-cards .ebiz-benefit-card {
+  border-radius: 42px 25px 25px 42px;
+}
+
+.ebiz-benefit-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--ebiz-gold-dark);
+  box-shadow:
+    0 16px 30px rgba(26,35,48,.11),
+    0 0 18px rgba(218,169,47,.13);
+}
+
+/* Icon box */
+
+.ebiz-benefit-icon {
+  flex: 0 0 78px;
+  width: 78px;
+  height: 78px;
+  display: grid;
+  place-items: center;
+  border-radius: 18px;
+  color: #94630b;
+  background: linear-gradient(
+    145deg,
+    #fff6e5,
+    #f6e4bc
+  );
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.85);
+  transition: transform .35s ease;
+}
+
+.ebiz-benefit-card:hover .ebiz-benefit-icon {
+  transform: scale(1.07) rotate(-4deg);
+}
+
+.ebiz-benefit-content {
+  min-width: 0;
+}
+
+.ebiz-benefit-content h3 {
+  margin: 0;
+  color: #101e38;
+  font-size: clamp(16px, 1.25vw, 19px);
+  font-weight: 800;
+  line-height: 1.32;
+  letter-spacing: -.35px;
+}
+
+.ebiz-benefit-underline {
+  display: block;
+  width: 50px;
+  height: 4px;
+  margin-top: 13px;
+  border-radius: 10px;
+  background: var(--ebiz-gold);
+  transition: width .35s ease;
+}
+
+.ebiz-benefit-card:hover .ebiz-benefit-underline {
+  width: 85px;
+}
+
+/* Laptop centre */
+
+.ebiz-why-visual {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  min-height: 420px;
+  isolation: isolate;
+}
+
+.ebiz-inner-glow {
+  position: absolute;
+  z-index: -1;
+  top: 12%;
+  left: 50%;
+  width: 90%;
+  height: 75%;
+  border-radius: 50%;
+  background: rgba(255,255,255,.8);
+  filter: blur(40px);
+  transform: translateX(-50%);
+}
+
+.ebiz-gold-orbit {
+  position: absolute;
+  top: 43%;
+  left: 50%;
+  width: 340px;
+  height: 340px;
+  border: 2px solid transparent;
+  border-top-color: rgba(218,169,47,.85);
+  border-right-color: rgba(218,169,47,.32);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
+.ebiz-gold-orbit::before {
+  content: "";
+  position: absolute;
+  inset: 15px;
+  border: 1px solid rgba(218,169,47,.2);
+  border-radius: 50%;
+}
+
+.ebiz-laptop-wrap {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  margin-top: 20px;
+}
+
+.ebiz-laptop-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 15px 13px rgba(15,24,38,.17));
+  will-change: transform;
+}
+
+/* Golden podium */
+
+.ebiz-podium {
+  position: absolute;
+  z-index: 1;
+  left: 50%;
+  bottom: 0;
+  width: 92%;
+  height: 48px;
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+
+.ebiz-podium-top {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 33px;
+  border: 3px solid #d9aa45;
+  border-radius: 50%;
+  background: linear-gradient(
+    180deg,
+    #fff9e8,
+    #e8c477 65%,
+    #fff5dc
+  );
+  box-shadow:
+    inset 0 3px 5px rgba(255,255,255,.9),
+    0 5px 12px rgba(160,112,18,.18);
+}
+
+.ebiz-podium-base {
+  position: absolute;
+  top: 16px;
+  left: 5%;
+  width: 90%;
+  height: 23px;
+  border: 2px solid #d3a03b;
+  border-top: 0;
+  border-radius: 0 0 50% 50%;
+  background: linear-gradient(
+    180deg,
+    #f4d99d,
+    #b98320
+  );
+  box-shadow: 0 8px 12px rgba(123,82,10,.15);
+}
+
+.ebiz-podium-light {
+  position: absolute;
+  z-index: -1;
+  left: 50%;
+  bottom: -8px;
+  width: 100%;
+  height: 65px;
+  border-radius: 50%;
+  background: rgba(231,183,75,.35);
+  filter: blur(25px);
+  transform: translateX(-50%);
+}
+
+/* Tablet */
+
+@media (max-width: 1100px) {
+  .ebiz-why-container {
+    width: calc(100% - 40px);
+  }
+
+  .ebiz-why-layout {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .ebiz-why-visual {
+    grid-column: 1 / -1;
+    grid-row: 1;
+    width: min(560px, 100%);
+    min-height: 350px;
+    margin: 0 auto;
+  }
+
+  .ebiz-left-cards {
+    grid-column: 1;
+    grid-row: 2;
+  }
+
+  .ebiz-right-cards {
+    grid-column: 2;
+    grid-row: 2;
+  }
+
+  .ebiz-benefit-card {
+    min-height: 112px;
+    gap: 13px;
+    padding: 14px;
+  }
+
+  .ebiz-benefit-icon {
+    flex-basis: 62px;
+    width: 62px;
+    height: 62px;
+  }
+
+  .ebiz-benefit-content h3 {
+    font-size: 16px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 650px) {
+  .ebiz-why-section {
+    padding: 25px 0;
+  }
+
+  .ebiz-why-container {
+    width: calc(100% - 28px);
+  }
+
+  .ebiz-corner-top {
+    top: -245px;
+    left: -210px;
+  }
+
+  .ebiz-corner-bottom {
+    right: -210px;
+    bottom: -245px;
+  }
+
+  .ebiz-why-heading {
+    margin-bottom: 20px;
+  }
+
+  .ebiz-why-label {
+    gap: 8px;
+    margin-bottom: 15px;
+  }
+
+  .ebiz-why-label span {
+    width: 24px;
+  }
+
+  .ebiz-why-label strong {
+    padding: 8px 15px;
+    font-size: 12px;
+  }
+
+  .ebiz-why-title {
+    font-size: clamp(30px, 8vw, 38px);
+    line-height: 1.2;
+  }
+
+  .ebiz-why-description {
+    font-size: 13px;
+    line-height: 1.65;
+  }
+
+  .ebiz-why-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .ebiz-why-visual {
+    order: -1;
+    width: 100%;
+    min-height: 0;
+    padding: 8px 0 26px;
+  }
+
+  .ebiz-laptop-wrap {
+    width: 100%;
+    margin-top: 0;
+  }
+
+  .ebiz-gold-orbit {
+    width: 260px;
+    height: 260px;
+  }
+
+  .ebiz-podium {
+    bottom: 0;
+    width: 85%;
+  }
+
+  .ebiz-why-column {
+    width: 100%;
+    gap: 12px;
+  }
+
+  .ebiz-benefit-card,
+  .ebiz-left-cards .ebiz-benefit-card,
+  .ebiz-right-cards .ebiz-benefit-card {
+    min-height: 100px;
+    padding: 12px 15px;
+    border-radius: 19px;
+  }
+
+  .ebiz-benefit-icon {
+    flex-basis: 62px;
+    width: 62px;
+    height: 62px;
+    border-radius: 15px;
+  }
+
+  .ebiz-benefit-content h3 {
+    font-size: 16px;
+  }
+
+  .ebiz-benefit-underline {
+    margin-top: 8px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ebiz-benefit-card,
+  .ebiz-benefit-icon,
+  .ebiz-benefit-underline {
+    transition: none;
+  }
+}

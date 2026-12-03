@@ -1,0 +1,585 @@
+
+/* =====================================
+   BUSINESS IMPACT SECTION
+===================================== */
+
+.business-impact-section {
+  position: relative;
+  isolation: isolate;
+
+  width: 100%;
+
+  height: 100vh;
+  height: 100svh;
+
+  min-height: 620px;
+  max-height: 950px;
+
+  padding: 25px 4% 20px;
+
+  overflow: hidden;
+
+  background: #03152e;
+
+  color: #ffffff;
+}
+
+
+/* =====================================
+   BACKGROUND IMAGE
+===================================== */
+
+.impact-background-motion {
+  position: absolute;
+  inset: 0;
+
+  z-index: -3;
+
+  background-image: url("/images/bunissbg.png");
+
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+
+  transform: scale(1);
+
+  will-change: transform;
+}
+
+
+/* =====================================
+   DARK OVERLAY
+===================================== */
+
+.impact-background-overlay {
+  position: absolute;
+  inset: 0;
+
+  z-index: -2;
+
+  pointer-events: none;
+
+  background: linear-gradient(
+    180deg,
+    rgba(2, 15, 35, 0.25) 0%,
+    rgba(2, 15, 35, 0.10) 45%,
+    rgba(2, 15, 35, 0.35) 100%
+  );
+}
+
+
+/* =====================================
+   AMBIENT GLOW
+===================================== */
+
+.impact-orbit-glow {
+  position: absolute;
+
+  z-index: -1;
+
+  width: 480px;
+  height: 300px;
+
+  top: 30%;
+  left: 50%;
+
+  transform: translateX(-50%);
+
+  border-radius: 50%;
+
+  background: rgba(28, 111, 211, 0.13);
+
+  filter: blur(85px);
+
+  pointer-events: none;
+
+  opacity: 0.45;
+}
+
+
+/* =====================================
+   HEADING
+===================================== */
+
+.impact-heading-content {
+  position: relative;
+
+  z-index: 5;
+
+  width: 100%;
+  max-width: 800px;
+
+  margin: 0 auto;
+
+  text-align: center;
+}
+
+.impact-subtitle {
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 12px;
+
+  margin-bottom: 9px;
+
+  color: #f5bd42;
+
+  font-family: "Manrope", sans-serif;
+
+  font-size: 13px;
+  font-weight: 800;
+
+  letter-spacing: 3px;
+}
+
+.impact-subtitle-line {
+  display: block;
+
+  width: 30px;
+  height: 1px;
+
+  background: #f5bd42;
+}
+
+.impact-heading-content h2 {
+  margin: 0 0 8px;
+
+  color: #ffffff;
+
+  font-family: "Playfair Display", serif;
+
+  font-size: clamp(30px, 3.2vw, 43px);
+
+  font-weight: 700;
+
+  line-height: 1.15;
+}
+
+.impact-heading-content h2 span {
+  color: #f5bd42;
+}
+
+.impact-heading-content p {
+  margin: 0;
+
+  color: #d5e0ee;
+
+  font-family: "Manrope", sans-serif;
+
+  font-size: 14px;
+
+  line-height: 1.5;
+}
+
+
+/* =====================================
+   CARD STAGE
+===================================== */
+
+.impact-stage {
+  position: absolute;
+
+  inset: 0;
+
+  z-index: 4;
+
+  width: 100%;
+  max-width: 1500px;
+
+  margin: 0 auto;
+
+  pointer-events: none;
+}
+
+
+/* =====================================
+   IMPACT CARDS
+===================================== */
+
+.impact-card {
+  position: absolute;
+
+  z-index: 5;
+
+  width: 245px;
+  min-height: 155px;
+
+  padding: 17px 19px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  justify-content: center;
+
+  pointer-events: auto;
+
+  visibility: visible;
+
+  border-radius: 16px;
+
+  background: linear-gradient(
+    145deg,
+    rgba(12, 39, 73, 0.96),
+    rgba(3, 19, 42, 0.96)
+  );
+
+  border: 1px solid rgba(245, 189, 66, 0.55);
+
+  box-shadow:
+    0 15px 38px rgba(0, 0, 0, 0.3),
+    inset 0 1px 0 rgba(255, 255, 255, 0.1);
+
+  backdrop-filter: blur(14px);
+
+  -webkit-backdrop-filter: blur(14px);
+
+  transition:
+    transform 0.35s ease,
+    border-color 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+
+/* =====================================
+   CARD POSITIONS
+===================================== */
+
+.impact-left-top {
+  top: 33%;
+  left: 2.5%;
+}
+
+.impact-left-bottom {
+  top: 59%;
+  left: 2.5%;
+}
+
+.impact-right-top {
+  top: 33%;
+  right: 2.5%;
+}
+
+.impact-right-bottom {
+  top: 59%;
+  right: 2.5%;
+}
+
+
+/* =====================================
+   CARD HOVER
+===================================== */
+
+.impact-card:hover {
+  transform: translateY(-7px);
+
+  border-color: #ffd36b;
+
+  box-shadow:
+    0 20px 45px rgba(0, 0, 0, 0.38),
+    0 0 25px rgba(245, 189, 66, 0.12);
+}
+
+
+/* =====================================
+   CARD TOP
+===================================== */
+
+.impact-card-top {
+  display: flex;
+
+  align-items: center;
+  justify-content: space-between;
+
+  margin-bottom: 9px;
+}
+
+.impact-card-icon {
+  width: 43px;
+  height: 43px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  color: #f5bd42;
+
+  background: rgba(245, 189, 66, 0.11);
+
+  border: 1px solid rgba(245, 189, 66, 0.32);
+
+  border-radius: 12px;
+}
+
+.impact-card-number {
+  color: rgba(255, 255, 255, 0.55);
+
+  font-family: "Manrope", sans-serif;
+
+  font-size: 12px;
+  font-weight: 700;
+
+  letter-spacing: 1px;
+}
+
+
+/* =====================================
+   CARD VALUES
+===================================== */
+
+.impact-card-value {
+  margin-bottom: 5px;
+
+  color: #f5bd42;
+
+  font-family: "Manrope", sans-serif;
+
+  font-size: 29px;
+  font-weight: 800;
+
+  line-height: 1.15;
+}
+
+
+/* =====================================
+   CARD TITLES
+===================================== */
+
+.impact-card h3 {
+  margin: 0;
+
+  color: #ffffff;
+
+  font-family: "Manrope", sans-serif;
+
+  font-size: 14px;
+  font-weight: 750;
+
+  line-height: 1.45;
+}
+
+
+/* =====================================
+   CARD BOTTOM LINE
+===================================== */
+
+.impact-card-bottom-line {
+  width: 38px;
+  height: 2px;
+
+  margin-top: 10px;
+
+  background: linear-gradient(
+    90deg,
+    #f5bd42,
+    transparent
+  );
+}
+
+
+/* =====================================
+   BOTTOM GLOW
+===================================== */
+
+.impact-bottom-glow {
+  position: absolute;
+
+  z-index: -1;
+
+  width: 400px;
+  height: 100px;
+
+  left: 50%;
+  bottom: 0;
+
+  transform: translateX(-50%);
+
+  background: rgba(24, 108, 205, 0.2);
+
+  filter: blur(65px);
+
+  pointer-events: none;
+}
+
+
+/* =====================================
+   SMALL DESKTOP
+===================================== */
+
+@media (min-width: 851px) and (max-width: 1100px) {
+
+  .business-impact-section {
+    min-height: 620px;
+
+    padding-left: 3%;
+    padding-right: 3%;
+  }
+
+  .impact-card {
+    width: 205px;
+
+    min-height: 140px;
+
+    padding: 15px;
+  }
+
+  .impact-left-top,
+  .impact-right-top {
+    top: 35%;
+  }
+
+  .impact-left-bottom,
+  .impact-right-bottom {
+    top: 61%;
+  }
+
+  .impact-card-value {
+    font-size: 25px;
+  }
+
+}
+
+
+/* =====================================
+   TABLET
+===================================== */
+
+@media (max-width: 850px) {
+
+  .business-impact-section {
+    height: auto;
+
+    min-height: 100vh;
+
+    max-height: none;
+
+    padding: 45px 24px 40px;
+
+    overflow: hidden;
+  }
+
+  .impact-background-motion {
+    height: 540px;
+
+    background-size: auto 540px;
+
+    background-position: center top;
+  }
+
+  .impact-heading-content h2 {
+    font-size: 34px;
+  }
+
+  .impact-stage {
+    position: relative;
+
+    inset: auto;
+
+    z-index: 4;
+
+    display: grid;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 15px;
+
+    margin-top: 300px;
+
+    pointer-events: auto;
+  }
+
+  .impact-card {
+    position: relative;
+
+    inset: auto;
+
+    width: 100%;
+
+    min-height: 145px;
+  }
+
+}
+
+
+/* =====================================
+   MOBILE
+===================================== */
+
+@media (max-width: 550px) {
+
+  .business-impact-section {
+    padding: 38px 17px 32px;
+  }
+
+  .impact-background-motion {
+    height: 410px;
+
+    background-size: auto 410px;
+
+    background-position: center top;
+  }
+
+  .impact-subtitle {
+    font-size: 12px;
+
+    letter-spacing: 2px;
+
+    gap: 8px;
+  }
+
+  .impact-subtitle-line {
+    width: 19px;
+  }
+
+  .impact-heading-content h2 {
+    font-size: 30px;
+  }
+
+  .impact-heading-content p {
+    font-size: 13px;
+  }
+
+  .impact-stage {
+    grid-template-columns: 1fr;
+
+    gap: 13px;
+
+    margin-top: 230px;
+  }
+
+  .impact-card {
+    min-height: 125px;
+
+    padding: 16px 18px;
+  }
+
+  .impact-card-icon {
+    width: 40px;
+    height: 40px;
+  }
+
+  .impact-card-value {
+    font-size: 27px;
+  }
+
+  .impact-card h3 {
+    font-size: 14px;
+  }
+
+}
+
+
+/* =====================================
+   REDUCED MOTION
+===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .impact-card {
+    transition: none;
+  }
+
+}
