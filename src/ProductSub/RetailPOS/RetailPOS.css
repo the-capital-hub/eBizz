@@ -1,0 +1,873 @@
+/* =====================================================
+   eBizz Retail POS Billing Software
+   Corporate Royal Gold design system
+   All styles scoped to .rpos-page
+===================================================== */
+
+.rpos-page {
+  --rpos-navy: #071b36;
+  --rpos-deep: #031329;
+  --rpos-blue: #123c70;
+  --rpos-gold: #f5b900;
+  --rpos-gold-dark: #c58c00;
+  --rpos-soft-gold: #fff4d6;
+  --rpos-white: #ffffff;
+  --rpos-cloud: #f7f9fc;
+  --rpos-text: #202b3c;
+  --rpos-muted: #657185;
+  --rpos-border: #e4e8ef;
+  width: 100%;
+  overflow: hidden;
+  color: var(--rpos-text);
+  background: var(--rpos-white);
+  font-family: "Manrope", sans-serif;
+}
+
+.rpos-page *,
+.rpos-page *::before,
+.rpos-page *::after {
+  box-sizing: border-box;
+}
+
+.rpos-page a { text-decoration: none; }
+
+.rpos-container {
+  width: min(1200px, calc(100% - 48px));
+  margin-inline: auto;
+}
+
+.rpos-section { padding-block: 24px; }
+
+.rpos-section-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--rpos-gold-dark);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+}
+
+.rpos-section-label::before {
+  content: "";
+  width: 24px;
+  height: 2px;
+  background: var(--rpos-gold);
+}
+
+.rpos-section-heading {
+  max-width: 760px;
+  margin: 0 auto 25px;
+  text-align: center;
+}
+
+.rpos-section-heading h2,
+.rpos-overview-copy h2,
+.rpos-business-intro h2,
+.rpos-workflow-intro h2,
+.rpos-faq-intro h2,
+.rpos-final-cta h2 {
+  margin: 10px 0;
+  color: var(--rpos-navy);
+  font-family: "Playfair Display", serif;
+  font-size: clamp(28px, 3.3vw, 41px);
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+.rpos-section-heading h2 span,
+.rpos-overview-copy h2 span,
+.rpos-business-intro h2 span,
+.rpos-workflow-intro h2 span,
+.rpos-faq-intro h2 span {
+  color: var(--rpos-gold-dark);
+}
+
+.rpos-section-heading > p {
+  max-width: 650px;
+  margin: 0 auto;
+  color: var(--rpos-muted);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* Buttons */
+
+.rpos-button {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 11px 18px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  font-family: "Manrope", sans-serif;
+  font-size: 13px;
+  font-weight: 800;
+  transition: .25s ease;
+}
+
+.rpos-button-gold {
+  color: var(--rpos-deep);
+  background: var(--rpos-gold);
+  box-shadow: 0 7px 18px rgba(245, 185, 0, .16);
+}
+
+.rpos-button-gold:hover {
+  color: var(--rpos-deep);
+  background: #ffd044;
+  transform: translateY(-2px);
+}
+
+.rpos-button-outline {
+  color: #fff;
+  border-color: rgba(255,255,255,.7);
+  background: rgba(3,19,41,.12);
+}
+
+.rpos-button-outline:hover {
+  color: var(--rpos-deep);
+  border-color: var(--rpos-gold);
+  background: var(--rpos-gold);
+}
+
+/* Hero */
+
+.rpos-hero {
+  position: relative;
+  min-height: 365px;
+  display: flex;
+  align-items: center;
+  isolation: isolate;
+  color: #fff;
+  background:
+    linear-gradient(90deg, rgba(3,19,41,.99) 0%, rgba(3,19,41,.96) 35%, rgba(3,19,41,.62) 58%, rgba(3,19,41,.06) 100%),
+    url("/images/products/retail-pos-hero.webp") center right / cover no-repeat,
+    var(--rpos-deep);
+}
+
+.rpos-hero-shade {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(0deg, rgba(3,19,41,.12), transparent 45%);
+}
+
+.rpos-hero-inner {
+  position: relative;
+  z-index: 1;
+  padding-block: 20px 34px;
+}
+
+.rpos-breadcrumb {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-bottom: 26px;
+  color: rgba(255,255,255,.76);
+  font-size: 12px;
+}
+
+.rpos-breadcrumb a { color: rgba(255,255,255,.76); }
+.rpos-breadcrumb a:hover,
+.rpos-breadcrumb span { color: var(--rpos-gold); }
+
+.rpos-hero-copy { max-width: 570px; }
+
+.rpos-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 10px;
+  color: var(--rpos-gold);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+}
+
+.rpos-eyebrow span {
+  width: 22px;
+  height: 2px;
+  background: var(--rpos-gold);
+}
+
+.rpos-hero h1 {
+  margin: 0 0 14px;
+  color: #fff;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(38px, 5vw, 58px);
+  line-height: 1.04;
+  font-weight: 700;
+}
+
+.rpos-hero h1 strong {
+  display: block;
+  color: var(--rpos-gold);
+  font-weight: 700;
+}
+
+.rpos-hero-copy > p {
+  max-width: 470px;
+  margin: 0;
+  color: rgba(255,255,255,.9);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.rpos-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 11px;
+  margin-top: 20px;
+}
+
+.rpos-gold-wave {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: 9px;
+  background: linear-gradient(90deg, transparent, var(--rpos-gold), #fff0a8, var(--rpos-gold), transparent);
+  clip-path: polygon(0 0, 16% 100%, 45% 0, 70% 100%, 100% 0, 100% 100%, 0 100%);
+}
+
+/* Highlights */
+
+.rpos-highlights {
+  background: #fff;
+  border-bottom: 1px solid var(--rpos-border);
+}
+
+.rpos-highlights-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.rpos-highlight {
+  min-height: 88px;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 13px 16px;
+  border-right: 1px solid var(--rpos-border);
+}
+
+.rpos-highlight:last-child { border-right: 0; }
+
+.rpos-highlight-icon {
+  flex: 0 0 44px;
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  color: #d69b00;
+}
+
+.rpos-highlight-icon svg {
+  width: 33px;
+  height: 33px;
+  stroke-width: 1.7;
+}
+
+.rpos-highlight h3 {
+  margin: 0 0 4px;
+  color: var(--rpos-navy);
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.rpos-highlight p {
+  margin: 0;
+  color: var(--rpos-muted);
+  font-size: 12px;
+  line-height: 1.45;
+}
+
+/* Overview */
+
+.rpos-overview { background: #fff; }
+
+.rpos-overview-grid {
+  display: grid;
+  grid-template-columns: 1.03fr .97fr;
+  align-items: center;
+  gap: 34px;
+}
+
+.rpos-dashboard-visual {
+  position: relative;
+  min-height: 270px;
+  overflow: hidden;
+  border: 1px solid var(--rpos-border);
+  border-radius: 15px;
+  background:
+    radial-gradient(circle at 20% 20%, #fff5d9, transparent 45%),
+    linear-gradient(135deg, #e8edf4, #f8f9fc);
+}
+
+.rpos-dashboard-visual > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.rpos-dashboard-fallback::before {
+  content: "eBizz POS";
+  position: absolute;
+  top: 28px;
+  left: 25px;
+  color: rgba(7,27,54,.13);
+  font-size: clamp(30px, 4vw, 48px);
+  font-weight: 900;
+  letter-spacing: 1px;
+}
+
+.rpos-dashboard-fallback::after {
+  content: "";
+  position: absolute;
+  right: -45px;
+  bottom: -100px;
+  width: 260px;
+  height: 260px;
+  border: 30px solid rgba(245,185,0,.2);
+  border-radius: 50%;
+}
+
+.rpos-dashboard-caption {
+  position: absolute;
+  right: 14px;
+  bottom: 14px;
+  left: 14px;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 11px 13px;
+  border: 1px solid rgba(255,255,255,.7);
+  border-radius: 10px;
+  background: rgba(255,255,255,.94);
+  box-shadow: 0 7px 22px rgba(3,19,41,.1);
+  backdrop-filter: blur(8px);
+}
+
+.rpos-caption-icon {
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  color: var(--rpos-navy);
+  background: var(--rpos-soft-gold);
+  border-radius: 9px;
+}
+
+.rpos-dashboard-caption strong,
+.rpos-dashboard-caption small { display: block; }
+
+.rpos-dashboard-caption strong {
+  color: var(--rpos-navy);
+  font-size: 13px;
+}
+
+.rpos-dashboard-caption small {
+  margin-top: 3px;
+  color: var(--rpos-muted);
+  font-size: 12px;
+}
+
+.rpos-overview-copy h2 {
+  margin: 10px 0 12px;
+  font-size: clamp(28px, 3.1vw, 39px);
+}
+
+.rpos-overview-copy > p {
+  margin: 0 0 15px;
+  color: var(--rpos-muted);
+  font-size: 13px;
+  line-height: 1.75;
+}
+
+.rpos-check-list {
+  display: grid;
+  gap: 9px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.rpos-check-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  color: var(--rpos-text);
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.rpos-check-list svg {
+  flex: 0 0 17px;
+  width: 17px;
+  height: 17px;
+  color: #e0a400;
+}
+
+/* Features */
+
+.rpos-features {
+  background: var(--rpos-cloud);
+  border-block: 1px solid var(--rpos-border);
+}
+
+.rpos-feature-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.rpos-feature-card {
+  position: relative;
+  min-height: 112px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px;
+  overflow: hidden;
+  border: 1px solid var(--rpos-border);
+  border-radius: 12px;
+  background: #fff;
+  transition: .25s ease;
+}
+
+.rpos-feature-card:hover {
+  transform: translateY(-3px);
+  border-color: rgba(245,185,0,.8);
+  box-shadow: 0 10px 24px rgba(7,27,54,.07);
+}
+
+.rpos-feature-icon {
+  flex: 0 0 39px;
+  width: 39px;
+  height: 39px;
+  display: grid;
+  place-items: center;
+  color: var(--rpos-navy);
+}
+
+.rpos-feature-icon svg {
+  width: 29px;
+  height: 29px;
+  stroke-width: 1.8;
+}
+
+.rpos-feature-copy h3 {
+  margin: 0 0 5px;
+  color: var(--rpos-navy);
+  font-size: 12px;
+  font-weight: 800;
+  line-height: 1.4;
+}
+
+.rpos-feature-copy p {
+  margin: 0;
+  color: var(--rpos-muted);
+  font-size: 12px;
+  line-height: 1.45;
+}
+
+.rpos-feature-index {
+  position: absolute;
+  top: 7px;
+  right: 9px;
+  color: #d6dbe3;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+/* Business types */
+
+.rpos-businesses { background: #fff; }
+
+.rpos-business-layout {
+  display: grid;
+  grid-template-columns: .72fr 1.65fr;
+  align-items: center;
+  gap: 28px;
+}
+
+.rpos-business-intro h2 {
+  margin: 10px 0;
+  font-size: clamp(27px, 3vw, 35px);
+}
+
+.rpos-business-intro > p {
+  margin: 0;
+  color: var(--rpos-muted);
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+.rpos-business-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.rpos-business-card {
+  overflow: hidden;
+  border: 1px solid var(--rpos-border);
+  border-radius: 12px;
+  background: #fff;
+  transition: .25s ease;
+}
+
+.rpos-business-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--rpos-gold);
+  box-shadow: 0 10px 22px rgba(7,27,54,.08);
+}
+
+.rpos-business-image {
+  position: relative;
+  min-height: 110px;
+  display: grid;
+  place-items: center;
+  background-position: center;
+  background-size: cover;
+}
+
+.rpos-business-image-1 {
+  background-image: linear-gradient(rgba(3,19,41,.08),rgba(3,19,41,.15)),url("/images/products/pos-retail-store.webp");
+}
+
+.rpos-business-image-2 {
+  background-image: linear-gradient(rgba(3,19,41,.08),rgba(3,19,41,.15)),url("/images/products/pos-restaurant.webp");
+}
+
+.rpos-business-image-3 {
+  background-image: linear-gradient(rgba(3,19,41,.08),rgba(3,19,41,.15)),url("/images/products/pos-supermarket.webp");
+}
+
+.rpos-business-image-4 {
+  background-image: linear-gradient(rgba(3,19,41,.08),rgba(3,19,41,.15)),url("/images/products/pos-wholesale.webp");
+}
+
+.rpos-business-image-icon {
+  position: absolute;
+  right: 10px;
+  bottom: -16px;
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  color: #d49a00;
+  border: 3px solid #fff;
+  border-radius: 50%;
+  background: var(--rpos-soft-gold);
+}
+
+.rpos-business-image-icon svg {
+  width: 18px;
+  height: 18px;
+}
+
+.rpos-business-card-copy {
+  min-height: 78px;
+  padding: 13px 10px 10px;
+  text-align: center;
+}
+
+.rpos-business-card-copy h3 {
+  margin: 0 0 5px;
+  color: var(--rpos-navy);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.rpos-business-card-copy p {
+  margin: 0;
+  color: var(--rpos-muted);
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+/* Workflow */
+
+.rpos-workflow {
+  background: var(--rpos-cloud);
+  border-block: 1px solid var(--rpos-border);
+}
+
+.rpos-workflow-layout {
+  display: grid;
+  grid-template-columns: .72fr 1.65fr;
+  align-items: center;
+  gap: 28px;
+}
+
+.rpos-workflow-intro h2 {
+  margin: 10px 0;
+  font-size: clamp(27px, 3vw, 35px);
+}
+
+.rpos-workflow-intro > p {
+  margin: 0;
+  color: var(--rpos-muted);
+  font-size: 12px;
+  line-height: 1.65;
+}
+
+.rpos-workflow-steps {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr auto 1fr auto 1fr;
+  align-items: center;
+  gap: 8px;
+}
+
+.rpos-workflow-step {
+  min-height: 140px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 8px;
+  text-align: center;
+  border: 1px solid #f1e5c5;
+  border-radius: 12px;
+  background: #fffbf0;
+}
+
+.rpos-workflow-icon {
+  width: 45px;
+  height: 45px;
+  display: grid;
+  place-items: center;
+  margin-bottom: 9px;
+  color: #d49a00;
+  background: var(--rpos-soft-gold);
+  border-radius: 11px;
+}
+
+.rpos-workflow-icon svg {
+  width: 25px;
+  height: 25px;
+}
+
+.rpos-workflow-step h3 {
+  margin: 0 0 5px;
+  color: var(--rpos-navy);
+  font-size: 12px;
+  font-weight: 800;
+  line-height: 1.35;
+}
+
+.rpos-workflow-step p {
+  margin: 0;
+  color: var(--rpos-muted);
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.rpos-workflow-arrow { color: #d69b00; }
+
+/* FAQ */
+
+.rpos-faq { background: #fff; }
+
+.rpos-faq-layout {
+  display: grid;
+  grid-template-columns: .8fr 1.2fr;
+  align-items: start;
+  gap: 35px;
+}
+
+.rpos-faq-intro h2 {
+  margin: 10px 0;
+  font-size: clamp(27px, 3vw, 36px);
+}
+
+.rpos-faq-intro > p {
+  margin: 0;
+  color: var(--rpos-muted);
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+.rpos-faq-list { display: grid; gap: 8px; }
+
+.rpos-faq-item {
+  overflow: hidden;
+  border: 1px solid #dce2eb;
+  border-radius: 9px;
+  background: #fff;
+  transition: .2s ease;
+}
+
+.rpos-faq-item.is-open {
+  border-color: rgba(245,185,0,.8);
+  box-shadow: 0 6px 18px rgba(7,27,54,.05);
+}
+
+.rpos-faq-question {
+  width: 100%;
+  min-height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 11px 14px;
+  border: 0;
+  color: var(--rpos-navy);
+  background: transparent;
+  text-align: left;
+  font-family: "Manrope", sans-serif;
+  font-size: 12px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.rpos-faq-question svg {
+  flex: 0 0 18px;
+  color: var(--rpos-gold-dark);
+  transition: transform .2s ease;
+}
+
+.rpos-faq-item.is-open .rpos-faq-question svg { transform: rotate(180deg); }
+
+.rpos-faq-answer {
+  padding: 0 14px 13px;
+  color: var(--rpos-muted);
+  font-size: 12px;
+  line-height: 1.65;
+}
+
+/* Final CTA */
+
+.rpos-final-cta {
+  padding: 0 0 25px;
+  background: #fff;
+}
+
+.rpos-final-cta-box {
+  position: relative;
+  min-height: 205px;
+  display: grid;
+  grid-template-columns: 1fr .9fr;
+  align-items: center;
+  gap: 25px;
+  overflow: hidden;
+  padding: 28px 34px;
+  border-radius: 16px;
+  color: #fff;
+  background:
+    linear-gradient(90deg,rgba(3,19,41,.99) 0%,rgba(7,27,54,.96) 52%,rgba(7,27,54,.55) 100%),
+    url("/images/products/pos-cta.webp") center right / cover no-repeat,
+    var(--rpos-deep);
+}
+
+.rpos-final-cta-copy,
+.rpos-final-cta-action {
+  position: relative;
+  z-index: 2;
+}
+
+.rpos-final-cta h2 {
+  max-width: 520px;
+  margin: 10px 0 0;
+  color: #fff;
+  font-size: clamp(27px, 3.2vw, 39px);
+}
+
+.rpos-final-cta h2 span {
+  display: block;
+  color: var(--rpos-gold);
+}
+
+.rpos-final-cta-action { max-width: 390px; }
+
+.rpos-final-cta-action > p {
+  margin: 0 0 16px;
+  color: rgba(255,255,255,.85);
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.rpos-cta-decoration {
+  position: absolute;
+  right: 7%;
+  bottom: -30px;
+  color: rgba(245,185,0,.16);
+}
+
+.rpos-cta-decoration svg {
+  width: 190px;
+  height: 190px;
+  stroke-width: .8;
+}
+
+/* Responsive */
+
+@media (max-width: 1050px) {
+  .rpos-feature-grid { grid-template-columns: repeat(3, 1fr); }
+  .rpos-business-layout,.rpos-workflow-layout { grid-template-columns: 1fr; }
+  .rpos-business-grid { max-width: 850px; width: 100%; margin-inline: auto; }
+  .rpos-workflow-steps { max-width: 850px; width: 100%; margin-inline: auto; }
+}
+
+@media (max-width: 760px) {
+  .rpos-container { width: calc(100% - 32px); }
+  .rpos-section { padding-block: 22px; }
+
+  .rpos-hero {
+    min-height: 430px;
+    background:
+      linear-gradient(90deg,rgba(3,19,41,.97),rgba(3,19,41,.76)),
+      url("/images/products/retail-pos-hero.webp") center / cover no-repeat,
+      var(--rpos-deep);
+  }
+
+  .rpos-hero h1 { font-size: clamp(36px, 8vw, 48px); }
+  .rpos-hero-copy > p { font-size: 13px; }
+
+  .rpos-highlights-grid { grid-template-columns: repeat(2, 1fr); }
+  .rpos-highlight { min-height: 78px; padding: 11px 8px; border-bottom: 1px solid var(--rpos-border); }
+  .rpos-highlight:nth-child(2) { border-right: 0; }
+  .rpos-highlight:nth-child(n+3) { border-bottom: 0; }
+  .rpos-highlight-icon { flex-basis: 35px; width: 35px; }
+  .rpos-highlight-icon svg { width: 27px; height: 27px; }
+  .rpos-highlight h3 { font-size: 12px; }
+
+  .rpos-overview-grid,.rpos-faq-layout { grid-template-columns: 1fr; gap: 22px; }
+  .rpos-dashboard-visual { min-height: 260px; }
+  .rpos-feature-grid { grid-template-columns: repeat(2, 1fr); }
+  .rpos-business-grid { grid-template-columns: repeat(2, 1fr); }
+  .rpos-workflow-steps { grid-template-columns: repeat(4, 1fr); gap: 8px; }
+  .rpos-workflow-arrow { display: none; }
+  .rpos-final-cta-box { grid-template-columns: 1fr; gap: 18px; padding: 25px 22px; }
+  .rpos-cta-decoration { right: -30px; opacity: .6; }
+}
+
+@media (max-width: 480px) {
+  .rpos-container { width: calc(100% - 28px); }
+  .rpos-hero { min-height: 445px; }
+  .rpos-breadcrumb { margin-bottom: 24px; }
+  .rpos-hero h1 { font-size: 35px; }
+  .rpos-hero-actions { flex-direction: column; align-items: stretch; }
+  .rpos-hero-actions .rpos-button { width: 100%; }
+
+  .rpos-section-heading h2,
+  .rpos-overview-copy h2,
+  .rpos-business-intro h2,
+  .rpos-workflow-intro h2,
+  .rpos-faq-intro h2 { font-size: 28px; }
+
+  .rpos-feature-grid { grid-template-columns: 1fr; }
+  .rpos-feature-card { min-height: 88px; }
+  .rpos-workflow-steps { grid-template-columns: repeat(2, 1fr); }
+  .rpos-final-cta-box { padding: 23px 18px; }
+  .rpos-final-cta h2 { font-size: 29px; }
+  .rpos-final-cta-action .rpos-button { width: 100%; }
+}

@@ -1,0 +1,759 @@
+
+/* =====================================
+   EBIZZ ABOUT PAGE
+   Corporate Royal Gold
+===================================== */
+
+.about-page {
+  --about-navy: #071b36;
+  --about-deep: #031329;
+  --about-blue: #123c70;
+  --about-gold: #f5b900;
+  --about-gold-dark: #d99b00;
+  --about-cream: #fbf8f1;
+  --about-white: #ffffff;
+  --about-text: #17283e;
+  --about-muted: #526174;
+
+  width: 100%;
+  overflow: hidden;
+  background: var(--about-cream);
+  color: var(--about-text);
+}
+
+.about-page * {
+  box-sizing: border-box;
+}
+
+.about-page img {
+  display: block;
+  max-width: 100%;
+}
+
+/* =====================================
+   HERO BANNER
+===================================== */
+
+.about-hero {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: 350px;
+  padding: 45px 6%;
+  overflow: hidden;
+  isolation: isolate;
+  background: var(--about-deep);
+}
+
+.about-hero-image {
+  position: absolute;
+  z-index: -2;
+  inset: 0 0 0 25%;
+  background-image: url("/images/about/about-hero.webp");
+  background-size: cover;
+  background-position: center 48%;
+}
+
+.about-hero-overlay {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background:
+    linear-gradient(
+      90deg,
+      #031329 0%,
+      rgba(3, 19, 41, 0.96) 28%,
+      rgba(3, 19, 41, 0.73) 47%,
+      rgba(3, 19, 41, 0.05) 100%
+    ),
+    linear-gradient(
+      0deg,
+      rgba(3, 19, 41, 0.2),
+      transparent 50%
+    );
+}
+
+.about-hero-content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 650px;
+}
+
+.about-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 24px;
+  color: #e1e9f3;
+  font-size: 13px;
+}
+
+.about-breadcrumb a {
+  color: #e1e9f3;
+  transition: color 0.3s ease;
+}
+
+.about-breadcrumb a:hover {
+  color: var(--about-gold);
+}
+
+.about-breadcrumb span:nth-child(2) {
+  color: var(--about-gold);
+  font-size: 18px;
+}
+
+.about-hero h1 {
+  margin: 0;
+  color: var(--about-white);
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(42px, 5.2vw, 66px);
+  font-weight: 700;
+  line-height: 1.06;
+}
+
+.about-hero h1 span {
+  color: var(--about-gold);
+}
+
+.about-hero-content > p {
+  margin: 15px 0 17px;
+  color: #edf2f8;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+.about-gold-line,
+.about-small-line {
+  display: block;
+  width: 48px;
+  height: 3px;
+  background: var(--about-gold);
+}
+
+/* =====================================
+   WHO WE ARE
+===================================== */
+
+.about-who-section {
+  position: relative;
+  padding: 48px 6%;
+  background:
+    radial-gradient(
+      circle at 10% 15%,
+      rgba(245, 185, 0, 0.07),
+      transparent 28%
+    ),
+    var(--about-cream);
+}
+
+.about-who-section::after {
+  content: "";
+  position: absolute;
+  right: -90px;
+  bottom: -75px;
+  width: 300px;
+  height: 140px;
+  border-top: 2px solid rgba(245, 185, 0, 0.55);
+  border-radius: 50%;
+  transform: rotate(-18deg);
+  pointer-events: none;
+}
+
+.about-who-container {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  align-items: center;
+  gap: 48px;
+  width: 100%;
+  max-width: 1350px;
+  margin: 0 auto;
+}
+
+.about-who-image-wrap {
+  position: relative;
+  min-width: 0;
+  padding: 0 0 12px 12px;
+}
+
+.about-team-image {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 5px 20px 5px 20px;
+  box-shadow: 0 18px 40px rgba(7, 27, 54, 0.14);
+}
+
+.about-image-frame {
+  position: absolute;
+  z-index: 1;
+  inset: 15px -12px -12px 0;
+  border: 1px solid var(--about-gold-dark);
+  border-radius: 5px 20px 5px 20px;
+}
+
+.about-image-dots {
+  position: absolute;
+  z-index: 3;
+  top: -18px;
+  left: -15px;
+  width: 80px;
+  height: 80px;
+  background-image: radial-gradient(
+    var(--about-gold) 2px,
+    transparent 2px
+  );
+  background-size: 14px 14px;
+  opacity: 0.75;
+}
+
+.about-who-content {
+  max-width: 680px;
+}
+
+.about-section-label {
+  display: inline-block;
+  color: var(--about-gold-dark);
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+}
+
+.about-who-content .about-small-line {
+  margin-top: 9px;
+  margin-bottom: 15px;
+}
+
+.about-who-content p {
+  margin: 0 0 13px;
+  color: var(--about-text);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.7;
+}
+
+/* =====================================
+   MISSION AND VISION
+===================================== */
+
+.about-mission-section {
+  position: relative;
+  padding: 43px 6%;
+  overflow: hidden;
+  background:
+    radial-gradient(
+      ellipse at 50% 50%,
+      rgba(18, 60, 112, 0.48),
+      transparent 70%
+    ),
+    linear-gradient(
+      115deg,
+      #031329,
+      #071f3c 55%,
+      #031329
+    );
+  color: var(--about-white);
+}
+
+.about-mission-container {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: 1fr 1px 1fr;
+  align-items: center;
+  gap: 45px;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.about-mission-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 25px;
+}
+
+.about-mission-icon {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 75px;
+  height: 75px;
+  color: var(--about-gold);
+}
+
+.about-mission-content h2 {
+  margin: 0 0 10px;
+  color: white;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.about-mission-content h2 span {
+  color: var(--about-gold);
+}
+
+.about-mission-content p {
+  max-width: 440px;
+  margin: 0;
+  color: #e0e8f2;
+  font-size: 14px;
+  line-height: 1.75;
+}
+
+.about-mission-divider {
+  width: 1px;
+  height: 130px;
+  background: linear-gradient(
+    transparent,
+    rgba(245, 185, 0, 0.85),
+    transparent
+  );
+}
+
+/* =====================================
+   OUR APPROACH
+===================================== */
+
+.about-approach-section {
+  padding: 43px 6% 52px;
+  background:
+    linear-gradient(
+      120deg,
+      rgba(245, 185, 0, 0.035),
+      transparent 40%
+    ),
+    #ffffff;
+}
+
+.about-approach-container {
+  width: 100%;
+  max-width: 1350px;
+  margin: 0 auto;
+}
+
+.about-approach-heading {
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.about-approach-heading .about-section-label {
+  position: relative;
+  color: var(--about-gold-dark);
+}
+
+.about-approach-heading .about-section-label::before,
+.about-approach-heading .about-section-label::after {
+  content: "";
+  display: inline-block;
+  width: 48px;
+  height: 2px;
+  margin: 0 18px 4px;
+  background: var(--about-gold);
+}
+
+.about-approach-heading h2 {
+  margin: 12px 0 0;
+  color: var(--about-navy);
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(27px, 3.2vw, 40px);
+  line-height: 1.2;
+}
+
+.about-approach-heading h2 span {
+  color: var(--about-gold-dark);
+}
+
+.about-approach-timeline {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.about-timeline-line {
+  position: absolute;
+  top: 38px;
+  right: 9%;
+  left: 9%;
+  height: 2px;
+  background: linear-gradient(
+    90deg,
+    var(--about-gold-dark),
+    #f9d77a,
+    var(--about-gold-dark)
+  );
+}
+
+.about-approach-step {
+  position: relative;
+  z-index: 1;
+  min-width: 0;
+  text-align: center;
+}
+
+.about-step-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 76px;
+  height: 76px;
+  margin: 0 auto 13px;
+  border: 1px solid rgba(245, 185, 0, 0.5);
+  border-radius: 50%;
+  background: linear-gradient(
+    145deg,
+    #fffefa,
+    #ffedc7
+  );
+  color: var(--about-navy);
+  box-shadow: 0 7px 18px rgba(7, 27, 54, 0.1);
+  transition:
+    transform 0.3s ease,
+    background 0.3s ease;
+}
+
+.about-approach-step:hover .about-step-icon {
+  transform: translateY(-5px);
+  background: var(--about-gold);
+}
+
+.about-approach-step h3 {
+  margin: 0 0 8px;
+  color: var(--about-navy);
+  font-size: 15px;
+  font-weight: 800;
+  line-height: 1.35;
+}
+
+.about-approach-step p {
+  max-width: 190px;
+  margin: 0 auto;
+  color: var(--about-muted);
+  font-size: 12px;
+  line-height: 1.65;
+}
+
+/* =====================================
+   WHY BUSINESSES TRUST US
+===================================== */
+
+.about-trust-section {
+  position: relative;
+  padding: 48px 6% 65px;
+  overflow: hidden;
+  isolation: isolate;
+  background:
+    radial-gradient(
+      ellipse at 80% 20%,
+      rgba(18, 60, 112, 0.48),
+      transparent 55%
+    ),
+    linear-gradient(
+      125deg,
+      #031329,
+      #071b36 55%,
+      #031329
+    );
+}
+
+.about-trust-container {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: 1fr 1px 1fr;
+  align-items: center;
+  gap: 48px;
+  width: 100%;
+  max-width: 1350px;
+  margin: 0 auto;
+}
+
+.about-trust-heading .about-section-label {
+  color: var(--about-gold);
+}
+
+.about-trust-heading h2 {
+  margin: 17px 0 0;
+  color: #ffffff;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(30px, 3.3vw, 43px);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.about-trust-heading h2 span {
+  color: var(--about-gold);
+}
+
+.about-trust-divider {
+  width: 1px;
+  height: 145px;
+  background: linear-gradient(
+    transparent,
+    rgba(245, 185, 0, 0.85),
+    transparent
+  );
+}
+
+.about-trust-content p {
+  max-width: 560px;
+  margin: 0;
+  color: #e0e8f2;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.about-trust-decoration {
+  position: absolute;
+  z-index: -1;
+  right: -100px;
+  bottom: -180px;
+  width: 650px;
+  height: 240px;
+  border: 1px solid rgba(245, 185, 0, 0.35);
+  border-radius: 50%;
+  transform: rotate(-10deg);
+  box-shadow:
+    0 0 0 18px rgba(245, 185, 0, 0.025),
+    0 0 0 40px rgba(245, 185, 0, 0.018);
+}
+
+/* =====================================
+   TABLET
+===================================== */
+
+@media (max-width: 1000px) {
+  .about-who-container {
+    gap: 32px;
+  }
+
+  .about-mission-container {
+    gap: 25px;
+  }
+
+  .about-mission-card {
+    gap: 16px;
+  }
+
+  .about-approach-timeline {
+    gap: 10px;
+  }
+
+  .about-trust-container {
+    gap: 28px;
+  }
+}
+
+/* =====================================
+   SMALL TABLET
+===================================== */
+
+@media (max-width: 760px) {
+  .about-hero {
+    min-height: 330px;
+    padding: 40px 5%;
+  }
+
+  .about-hero-image {
+    left: 15%;
+    background-position: 62% center;
+  }
+
+  .about-hero-overlay {
+    background: linear-gradient(
+      90deg,
+      #031329 0%,
+      rgba(3, 19, 41, 0.94) 45%,
+      rgba(3, 19, 41, 0.35) 100%
+    );
+  }
+
+  .about-who-section,
+  .about-approach-section,
+  .about-trust-section {
+    padding-right: 5%;
+    padding-left: 5%;
+  }
+
+  .about-who-container {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .about-team-image {
+    height: 330px;
+  }
+
+  .about-mission-container {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .about-mission-divider {
+    width: 100%;
+    height: 1px;
+    background: linear-gradient(
+      90deg,
+      transparent,
+      rgba(245, 185, 0, 0.75),
+      transparent
+    );
+  }
+
+  .about-approach-timeline {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    row-gap: 28px;
+  }
+
+  .about-timeline-line {
+    display: none;
+  }
+
+  .about-trust-container {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .about-trust-divider {
+    width: 48px;
+    height: 2px;
+    background: var(--about-gold);
+  }
+}
+
+/* =====================================
+   MOBILE
+===================================== */
+
+@media (max-width: 520px) {
+  .about-hero {
+    min-height: 310px;
+    padding: 30px 5%;
+  }
+
+  .about-hero h1 {
+    font-size: 43px;
+  }
+
+  .about-hero-content > p {
+    font-size: 15px;
+  }
+
+  .about-breadcrumb {
+    margin-bottom: 20px;
+  }
+
+  .about-who-section {
+    padding-top: 35px;
+    padding-bottom: 35px;
+  }
+
+  .about-team-image {
+    height: 245px;
+  }
+
+  .about-who-content p {
+    font-size: 13px;
+    line-height: 1.75;
+  }
+
+  .about-mission-section {
+    padding: 35px 5%;
+  }
+
+  .about-mission-card {
+    gap: 14px;
+  }
+
+  .about-mission-icon {
+    width: 52px;
+    height: 52px;
+  }
+
+  .about-mission-icon svg {
+    width: 44px;
+    height: 44px;
+  }
+
+  .about-mission-content h2 {
+    font-size: 27px;
+  }
+
+  .about-mission-content p {
+    font-size: 13px;
+  }
+
+  .about-approach-section {
+    padding-top: 38px;
+    padding-bottom: 40px;
+  }
+
+  .about-approach-heading {
+    margin-bottom: 28px;
+  }
+
+  .about-approach-heading h2 {
+    font-size: 28px;
+  }
+
+  .about-approach-heading .about-section-label::before,
+  .about-approach-heading .about-section-label::after {
+    width: 20px;
+    margin-right: 8px;
+    margin-left: 8px;
+  }
+
+  .about-approach-timeline {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px 14px;
+  }
+
+  .about-step-icon {
+    width: 62px;
+    height: 62px;
+  }
+
+  .about-approach-step h3 {
+    font-size: 13px;
+  }
+
+  .about-approach-step p {
+    font-size: 12px;
+  }
+
+  .about-trust-section {
+    padding-top: 40px;
+    padding-bottom: 55px;
+  }
+
+  .about-trust-heading h2 {
+    font-size: 32px;
+  }
+
+  .about-trust-content p {
+    font-size: 14px;
+  }
+}
+
+/* =====================================
+   REDUCED MOTION
+===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .about-page *,
+  .about-page *::before,
+  .about-page *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

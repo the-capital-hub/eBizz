@@ -1,0 +1,177 @@
+/* eBizz Manufacturing ERP | Corporate Royal Gold */
+.mfg-page {
+  --mfg-navy:#071b36; --mfg-deep:#031329; --mfg-blue:#123c70;
+  --mfg-gold:#f5b900; --mfg-gold-dark:#c58c00; --mfg-soft-gold:#fff4d6;
+  --mfg-white:#fff; --mfg-cloud:#f7f9fc; --mfg-text:#202b3c;
+  --mfg-muted:#657185; --mfg-border:#e4e8ef;
+  width:100%; overflow:hidden; color:var(--mfg-text); background:#fff;
+  font-family:"Manrope",sans-serif;
+}
+.mfg-page *, .mfg-page *::before, .mfg-page *::after { box-sizing:border-box; }
+.mfg-page a { text-decoration:none; }
+.mfg-container { width:min(1200px,calc(100% - 48px)); margin-inline:auto; }
+.mfg-section { padding-block:24px; }
+.mfg-section-label { display:inline-flex; align-items:center; gap:9px; color:var(--mfg-gold-dark); font-size:12px; font-weight:800; letter-spacing:1.2px; }
+.mfg-section-label::before { content:""; width:24px; height:2px; background:var(--mfg-gold); }
+.mfg-section-heading { max-width:760px; margin:0 auto 25px; text-align:center; }
+.mfg-section-heading h2,.mfg-overview-copy h2,.mfg-workflow-intro h2,.mfg-faq-intro h2,.mfg-final-cta h2 {
+  margin:10px 0; color:var(--mfg-navy); font-family:"Playfair Display",serif;
+  font-size:clamp(28px,3.3vw,41px); font-weight:700; line-height:1.15;
+}
+.mfg-section-heading h2 span,.mfg-overview-copy h2 span,.mfg-workflow-intro h2 span,.mfg-faq-intro h2 span { color:var(--mfg-gold-dark); }
+.mfg-section-heading>p { max-width:650px; margin:0 auto; color:var(--mfg-muted); font-size:13px; line-height:1.7; }
+.mfg-button { min-height:44px; display:inline-flex; align-items:center; justify-content:center; gap:9px; padding:11px 18px; border:1px solid transparent; border-radius:8px; font-family:"Manrope",sans-serif; font-size:13px; font-weight:800; transition:.25s ease; }
+.mfg-button-gold { color:var(--mfg-deep); background:var(--mfg-gold); box-shadow:0 7px 18px rgba(245,185,0,.16); }
+.mfg-button-gold:hover { color:var(--mfg-deep); background:#ffd044; transform:translateY(-2px); }
+.mfg-button-outline { color:#fff; border-color:rgba(255,255,255,.7); background:rgba(3,19,41,.12); }
+.mfg-button-outline:hover { color:var(--mfg-deep); border-color:var(--mfg-gold); background:var(--mfg-gold); }
+
+/* Hero */
+.mfg-hero { position:relative; min-height:365px; display:flex; align-items:center; isolation:isolate; color:#fff;
+  background:linear-gradient(90deg,rgba(3,19,41,.99) 0%,rgba(3,19,41,.96) 35%,rgba(3,19,41,.65) 59%,rgba(3,19,41,.08) 100%),url("/images/products/manufacturing-hero.webp") center right/cover no-repeat,var(--mfg-deep); }
+.mfg-hero-shade { position:absolute; inset:0; z-index:-1; background:linear-gradient(0deg,rgba(3,19,41,.12),transparent 45%); }
+.mfg-hero-inner { position:relative; z-index:1; padding-block:20px 34px; }
+.mfg-breadcrumb { display:flex; align-items:center; flex-wrap:wrap; gap:7px; margin-bottom:26px; color:rgba(255,255,255,.76); font-size:12px; }
+.mfg-breadcrumb a { color:rgba(255,255,255,.76); }
+.mfg-breadcrumb a:hover,.mfg-breadcrumb span { color:var(--mfg-gold); }
+.mfg-hero-copy { max-width:570px; }
+.mfg-eyebrow { display:flex; align-items:center; gap:9px; margin-bottom:10px; color:var(--mfg-gold); font-size:12px; font-weight:800; letter-spacing:1.2px; }
+.mfg-eyebrow span { width:22px; height:2px; background:var(--mfg-gold); }
+.mfg-hero h1 { margin:0 0 14px; color:#fff; font-family:"Playfair Display",serif; font-size:clamp(38px,5vw,58px); line-height:1.04; font-weight:700; }
+.mfg-hero h1 strong { display:block; color:var(--mfg-gold); font-weight:700; }
+.mfg-hero-copy>p { max-width:470px; margin:0; color:rgba(255,255,255,.9); font-size:14px; line-height:1.7; }
+.mfg-hero-buttons { display:flex; flex-wrap:wrap; gap:11px; margin-top:20px; }
+.mfg-gold-wave { position:absolute; right:0; bottom:0; left:0; height:9px; background:linear-gradient(90deg,transparent,var(--mfg-gold),#fff0a8,var(--mfg-gold),transparent); clip-path:polygon(0 0,16% 100%,45% 0,70% 100%,100% 0,100% 100%,0 100%); }
+
+/* Highlights */
+.mfg-highlights { background:#fff; border-bottom:1px solid var(--mfg-border); }
+.mfg-highlights-grid { display:grid; grid-template-columns:repeat(4,1fr); }
+.mfg-highlight { min-height:88px; display:flex; align-items:center; gap:13px; padding:13px 16px; border-right:1px solid var(--mfg-border); }
+.mfg-highlight:last-child { border-right:0; }
+.mfg-highlight-icon { flex:0 0 44px; width:44px; height:44px; display:grid; place-items:center; color:#d69b00; }
+.mfg-highlight-icon svg { width:33px; height:33px; stroke-width:1.7; }
+.mfg-highlight h3 { margin:0 0 4px; color:var(--mfg-navy); font-size:13px; font-weight:800; }
+.mfg-highlight p { margin:0; color:var(--mfg-muted); font-size:12px; line-height:1.45; }
+
+/* Overview */
+.mfg-overview { background:#fff; }
+.mfg-overview-grid { display:grid; grid-template-columns:1.03fr .97fr; align-items:center; gap:34px; }
+.mfg-dashboard-visual { position:relative; min-height:270px; overflow:hidden; border:1px solid var(--mfg-border); border-radius:15px; background:radial-gradient(circle at 20% 20%,#fff5d9,transparent 45%),linear-gradient(135deg,#e8edf4,#f8f9fc); }
+.mfg-dashboard-visual>img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+.mfg-dashboard-fallback::before { content:"MANUFACTURING ERP"; position:absolute; top:28px; left:25px; color:rgba(7,27,54,.13); font-size:clamp(25px,3.4vw,42px); font-weight:900; letter-spacing:1px; }
+.mfg-dashboard-fallback::after { content:""; position:absolute; right:-45px; bottom:-100px; width:260px; height:260px; border:30px solid rgba(245,185,0,.2); border-radius:50%; }
+.mfg-dashboard-caption { position:absolute; right:14px; bottom:14px; left:14px; z-index:2; display:flex; align-items:center; gap:11px; padding:11px 13px; border:1px solid rgba(255,255,255,.7); border-radius:10px; background:rgba(255,255,255,.94); box-shadow:0 7px 22px rgba(3,19,41,.1); backdrop-filter:blur(8px); }
+.mfg-caption-icon { width:40px; height:40px; display:grid; place-items:center; color:var(--mfg-navy); background:var(--mfg-soft-gold); border-radius:9px; }
+.mfg-dashboard-caption strong,.mfg-dashboard-caption small { display:block; }
+.mfg-dashboard-caption strong { color:var(--mfg-navy); font-size:13px; }
+.mfg-dashboard-caption small { margin-top:3px; color:var(--mfg-muted); font-size:12px; }
+.mfg-overview-copy h2 { margin:10px 0 12px; font-size:clamp(28px,3.1vw,39px); }
+.mfg-overview-copy>p { margin:0 0 15px; color:var(--mfg-muted); font-size:13px; line-height:1.75; }
+.mfg-check-list { display:grid; gap:9px; margin:0; padding:0; list-style:none; }
+.mfg-check-list li { display:flex; align-items:flex-start; gap:9px; color:var(--mfg-text); font-size:12px; font-weight:700; line-height:1.5; }
+.mfg-check-list svg { flex:0 0 17px; width:17px; height:17px; color:#e0a400; }
+
+/* Features */
+.mfg-features { background:var(--mfg-cloud); border-block:1px solid var(--mfg-border); }
+.mfg-feature-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:10px; }
+.mfg-feature-card { position:relative; min-height:112px; display:flex; align-items:center; gap:12px; padding:14px; overflow:hidden; border:1px solid var(--mfg-border); border-radius:12px; background:#fff; transition:.25s ease; }
+.mfg-feature-card:hover { transform:translateY(-3px); border-color:rgba(245,185,0,.8); box-shadow:0 10px 24px rgba(7,27,54,.07); }
+.mfg-feature-icon { flex:0 0 39px; width:39px; height:39px; display:grid; place-items:center; color:var(--mfg-navy); }
+.mfg-feature-icon svg { width:29px; height:29px; stroke-width:1.8; }
+.mfg-feature-copy h3 { margin:0 0 5px; color:var(--mfg-navy); font-size:12px; font-weight:800; line-height:1.4; }
+.mfg-feature-copy p { margin:0; color:var(--mfg-muted); font-size:12px; line-height:1.45; }
+.mfg-feature-index { position:absolute; top:7px; right:9px; color:#d6dbe3; font-size:12px; font-weight:800; }
+
+/* Workflow */
+.mfg-workflow { background:#fff; }
+.mfg-workflow-layout { display:grid; grid-template-columns:.75fr 1.65fr; align-items:center; gap:28px; }
+.mfg-workflow-intro h2 { margin:9px 0; font-size:clamp(27px,3vw,35px); }
+.mfg-workflow-intro>p { margin:0; color:var(--mfg-muted); font-size:12px; line-height:1.65; }
+.mfg-workflow-steps { display:grid; grid-template-columns:1fr auto 1fr auto 1fr auto 1fr; align-items:center; gap:8px; }
+.mfg-workflow-step { min-height:142px; display:flex; flex-direction:column; align-items:center; justify-content:center; padding:12px 8px; text-align:center; border:1px solid #f1e5c5; border-radius:12px; background:#fffbf0; }
+.mfg-workflow-icon { width:45px; height:45px; display:grid; place-items:center; margin-bottom:9px; color:#d49a00; background:var(--mfg-soft-gold); border-radius:11px; }
+.mfg-workflow-icon svg { width:25px; height:25px; }
+.mfg-workflow-step h3 { margin:0 0 5px; color:var(--mfg-navy); font-size:12px; font-weight:800; line-height:1.35; }
+.mfg-workflow-step p { margin:0; color:var(--mfg-muted); font-size:12px; line-height:1.4; }
+.mfg-workflow-arrow { color:#d69b00; }
+
+/* Benefits */
+.mfg-benefits { background:var(--mfg-cloud); border-top:1px solid var(--mfg-border); }
+.mfg-benefit-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; }
+.mfg-benefit-card { min-height:100px; display:flex; align-items:flex-start; gap:12px; padding:15px; border:1px solid var(--mfg-border); border-radius:11px; background:#fff; transition:.25s ease; }
+.mfg-benefit-card:hover { transform:translateY(-3px); border-color:var(--mfg-gold); }
+.mfg-benefit-icon { flex:0 0 37px; width:37px; height:37px; display:grid; place-items:center; color:#c58c00; background:var(--mfg-soft-gold); border-radius:9px; }
+.mfg-benefit-icon svg { width:21px; height:21px; }
+.mfg-benefit-card h3 { margin:1px 0 5px; color:var(--mfg-navy); font-size:12px; font-weight:800; line-height:1.4; }
+.mfg-benefit-card p { margin:0; color:var(--mfg-muted); font-size:12px; line-height:1.5; }
+
+/* FAQ */
+.mfg-faq { background:#fff; }
+.mfg-faq-layout { display:grid; grid-template-columns:.8fr 1.2fr; align-items:start; gap:35px; }
+.mfg-faq-intro h2 { margin:10px 0; font-size:clamp(27px,3vw,36px); }
+.mfg-faq-intro>p { margin:0; color:var(--mfg-muted); font-size:13px; line-height:1.65; }
+.mfg-faq-list { display:grid; gap:8px; }
+.mfg-faq-item { overflow:hidden; border:1px solid #dce2eb; border-radius:9px; background:#fff; transition:.2s ease; }
+.mfg-faq-item.is-open { border-color:rgba(245,185,0,.8); box-shadow:0 6px 18px rgba(7,27,54,.05); }
+.mfg-faq-question { width:100%; min-height:45px; display:flex; align-items:center; justify-content:space-between; gap:12px; padding:11px 14px; border:0; color:var(--mfg-navy); background:transparent; text-align:left; font-family:"Manrope",sans-serif; font-size:12px; font-weight:800; cursor:pointer; }
+.mfg-faq-question svg { flex:0 0 18px; color:var(--mfg-gold-dark); transition:transform .2s ease; }
+.mfg-faq-item.is-open .mfg-faq-question svg { transform:rotate(180deg); }
+.mfg-faq-answer { padding:0 14px 13px; color:var(--mfg-muted); font-size:12px; line-height:1.65; }
+
+/* CTA */
+.mfg-final-cta { padding:0 0 25px; background:#fff; }
+.mfg-final-cta-box { position:relative; min-height:210px; display:grid; grid-template-columns:1fr .9fr; align-items:center; gap:25px; overflow:hidden; padding:28px 34px; border-radius:16px; color:#fff;
+  background:linear-gradient(90deg,rgba(3,19,41,.99) 0%,rgba(7,27,54,.97) 52%,rgba(7,27,54,.55) 100%),url("/images/products/manufacturing-cta.webp") center right/cover no-repeat,var(--mfg-deep); }
+.mfg-final-cta-copy,.mfg-final-cta-action { position:relative; z-index:2; }
+.mfg-final-cta h2 { max-width:520px; margin:10px 0 0; color:#fff; font-size:clamp(27px,3.2vw,39px); }
+.mfg-final-cta h2 span { display:block; color:var(--mfg-gold); }
+.mfg-final-cta-action { max-width:390px; }
+.mfg-final-cta-action>p { margin:0 0 16px; color:rgba(255,255,255,.85); font-size:12px; line-height:1.7; }
+.mfg-cta-decoration { position:absolute; right:7%; bottom:-30px; color:rgba(245,185,0,.16); }
+.mfg-cta-decoration svg { width:190px; height:190px; stroke-width:.8; }
+
+/* Responsive */
+@media(max-width:1050px) {
+  .mfg-feature-grid { grid-template-columns:repeat(3,1fr); }
+  .mfg-workflow-layout { grid-template-columns:1fr; }
+  .mfg-workflow-steps { max-width:850px; width:100%; margin-inline:auto; }
+  .mfg-overview-grid { gap:25px; }
+}
+@media(max-width:760px) {
+  .mfg-container { width:calc(100% - 32px); }
+  .mfg-section { padding-block:22px; }
+  .mfg-hero { min-height:430px; background:linear-gradient(90deg,rgba(3,19,41,.97),rgba(3,19,41,.76)),url("/images/products/manufacturing-hero.webp") center/cover no-repeat,var(--mfg-deep); }
+  .mfg-hero h1 { font-size:clamp(36px,8vw,48px); }
+  .mfg-hero-copy>p { font-size:13px; }
+  .mfg-highlights-grid { grid-template-columns:repeat(2,1fr); }
+  .mfg-highlight { min-height:78px; padding:11px 8px; border-bottom:1px solid var(--mfg-border); }
+  .mfg-highlight:nth-child(2) { border-right:0; }
+  .mfg-highlight:nth-child(n+3) { border-bottom:0; }
+  .mfg-highlight-icon { flex-basis:35px; width:35px; }
+  .mfg-highlight-icon svg { width:27px; height:27px; }
+  .mfg-highlight h3 { font-size:12px; }
+  .mfg-overview-grid,.mfg-faq-layout { grid-template-columns:1fr; gap:22px; }
+  .mfg-dashboard-visual { min-height:260px; }
+  .mfg-feature-grid { grid-template-columns:repeat(2,1fr); }
+  .mfg-workflow-steps { grid-template-columns:repeat(4,1fr); gap:8px; }
+  .mfg-workflow-arrow { display:none; }
+  .mfg-benefit-grid { grid-template-columns:repeat(2,1fr); }
+  .mfg-final-cta-box { grid-template-columns:1fr; gap:18px; padding:25px 22px; }
+  .mfg-cta-decoration { right:-30px; opacity:.6; }
+}
+@media(max-width:480px) {
+  .mfg-container { width:calc(100% - 28px); }
+  .mfg-hero { min-height:445px; }
+  .mfg-breadcrumb { margin-bottom:24px; }
+  .mfg-hero h1 { font-size:35px; }
+  .mfg-hero-buttons { flex-direction:column; align-items:stretch; }
+  .mfg-hero-buttons .mfg-button { width:100%; }
+  .mfg-section-heading h2,.mfg-overview-copy h2,.mfg-workflow-intro h2,.mfg-faq-intro h2 { font-size:28px; }
+  .mfg-feature-grid { grid-template-columns:1fr; }
+  .mfg-feature-card { min-height:88px; }
+  .mfg-workflow-steps { grid-template-columns:repeat(2,1fr); }
+  .mfg-benefit-grid { grid-template-columns:1fr; }
+  .mfg-final-cta-box { padding:23px 18px; }
+  .mfg-final-cta h2 { font-size:29px; }
+  .mfg-final-cta-action .mfg-button { width:100%; }
+}

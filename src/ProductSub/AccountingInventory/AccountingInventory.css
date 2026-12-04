@@ -1,0 +1,177 @@
+/* eBizz Accounting & Inventory | Corporate Royal Gold */
+.ai-page {
+  --ai-navy:#071b36; --ai-deep:#031329; --ai-blue:#123c70;
+  --ai-gold:#f5b900; --ai-gold-dark:#c58c00; --ai-soft-gold:#fff4d6;
+  --ai-white:#fff; --ai-cloud:#f7f9fc; --ai-text:#202b3c;
+  --ai-muted:#657185; --ai-border:#e4e8ef;
+  width:100%; overflow:hidden; color:var(--ai-text); background:#fff;
+  font-family:"Manrope",sans-serif;
+}
+.ai-page *, .ai-page *::before, .ai-page *::after { box-sizing:border-box; }
+.ai-page a { text-decoration:none; }
+.ai-container { width:min(1200px,calc(100% - 48px)); margin-inline:auto; }
+.ai-section { padding-block:24px; }
+.ai-section-label { display:inline-flex; align-items:center; gap:9px; color:var(--ai-gold-dark); font-size:12px; font-weight:800; letter-spacing:1.2px; }
+.ai-section-label::before { content:""; width:24px; height:2px; background:var(--ai-gold); }
+.ai-section-heading { max-width:780px; margin:0 auto 24px; text-align:center; }
+.ai-section-heading h2,.ai-overview-copy h2,.ai-benefits-intro h2,.ai-industries-intro h2,.ai-faq-intro h2,.ai-final-cta h2 {
+  margin:10px 0; color:var(--ai-navy); font-family:"Playfair Display",serif;
+  font-size:clamp(28px,3.3vw,40px); font-weight:700; line-height:1.15;
+}
+.ai-section-heading h2 span,.ai-overview-copy h2 span,.ai-benefits-intro h2 span,.ai-industries-intro h2 span,.ai-faq-intro h2 span { color:var(--ai-gold-dark); }
+.ai-section-heading>p { max-width:660px; margin:0 auto; color:var(--ai-muted); font-size:13px; line-height:1.7; }
+.ai-button { min-height:44px; display:inline-flex; align-items:center; justify-content:center; gap:9px; padding:11px 18px; border:1px solid transparent; border-radius:8px; font-family:"Manrope",sans-serif; font-size:13px; font-weight:800; transition:.25s ease; }
+.ai-button-gold { color:var(--ai-deep); background:var(--ai-gold); box-shadow:0 7px 18px rgba(245,185,0,.16); }
+.ai-button-gold:hover { color:var(--ai-deep); background:#ffd044; transform:translateY(-2px); }
+.ai-button-outline { color:#fff; border-color:rgba(255,255,255,.7); background:rgba(3,19,41,.12); }
+.ai-button-outline:hover { color:var(--ai-deep); border-color:var(--ai-gold); background:var(--ai-gold); }
+
+/* Hero */
+.ai-hero { position:relative; min-height:365px; display:flex; align-items:center; isolation:isolate; color:#fff;
+  background:linear-gradient(90deg,rgba(3,19,41,.99) 0%,rgba(3,19,41,.96) 36%,rgba(3,19,41,.62) 59%,rgba(3,19,41,.04) 100%),url("/images/products/accounting-inventory-hero.webp") center right/cover no-repeat,var(--ai-deep); }
+.ai-hero-overlay { position:absolute; inset:0; z-index:-1; background:linear-gradient(0deg,rgba(3,19,41,.12),transparent 45%); }
+.ai-hero-inner { position:relative; z-index:1; padding-block:20px 34px; }
+.ai-breadcrumb { display:flex; align-items:center; flex-wrap:wrap; gap:7px; margin-bottom:26px; color:rgba(255,255,255,.76); font-size:12px; }
+.ai-breadcrumb a { color:rgba(255,255,255,.76); }
+.ai-breadcrumb a:hover,.ai-breadcrumb span { color:var(--ai-gold); }
+.ai-hero-copy { max-width:650px; }
+.ai-eyebrow { display:flex; align-items:center; gap:9px; margin-bottom:10px; color:var(--ai-gold); font-size:12px; font-weight:800; letter-spacing:1.2px; }
+.ai-eyebrow span { width:22px; height:2px; background:var(--ai-gold); }
+.ai-hero h1 { margin:0 0 14px; color:#fff; font-family:"Playfair Display",serif; font-size:clamp(35px,4.5vw,54px); line-height:1.05; font-weight:700; }
+.ai-hero h1 strong { display:block; color:var(--ai-gold); font-weight:700; }
+.ai-hero-copy>p { max-width:500px; margin:0; color:rgba(255,255,255,.9); font-size:14px; line-height:1.7; }
+.ai-hero-actions { display:flex; flex-wrap:wrap; gap:11px; margin-top:20px; }
+.ai-gold-wave { position:absolute; right:0; bottom:0; left:0; height:9px; background:linear-gradient(90deg,transparent,var(--ai-gold),#fff0a8,var(--ai-gold),transparent); clip-path:polygon(0 0,16% 100%,45% 0,70% 100%,100% 0,100% 100%,0 100%); }
+
+/* Highlights */
+.ai-highlights { background:#fff; border-bottom:1px solid var(--ai-border); }
+.ai-highlights-grid { display:grid; grid-template-columns:repeat(4,1fr); }
+.ai-highlight { min-height:88px; display:flex; align-items:center; gap:13px; padding:13px 16px; border-right:1px solid var(--ai-border); }
+.ai-highlight:last-child { border-right:0; }
+.ai-highlight-icon { flex:0 0 44px; width:44px; height:44px; display:grid; place-items:center; color:#d69b00; }
+.ai-highlight-icon svg { width:33px; height:33px; stroke-width:1.7; }
+.ai-highlight h3 { margin:0 0 4px; color:var(--ai-navy); font-size:13px; font-weight:800; }
+.ai-highlight p { margin:0; color:var(--ai-muted); font-size:12px; line-height:1.45; }
+
+/* Overview */
+.ai-overview { background:#fff; }
+.ai-overview-grid { display:grid; grid-template-columns:1.03fr .97fr; align-items:center; gap:34px; }
+.ai-overview-visual { position:relative; min-height:270px; overflow:hidden; border:1px solid var(--ai-border); border-radius:15px; background:radial-gradient(circle at 20% 20%,#fff5d9,transparent 45%),linear-gradient(135deg,#e8edf4,#f8f9fc); }
+.ai-overview-visual>img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+.ai-overview-fallback::before { content:"eBizz ACCOUNTS & INVENTORY"; position:absolute; top:28px; left:25px; color:rgba(7,27,54,.13); font-size:clamp(22px,3vw,38px); font-weight:900; letter-spacing:1px; }
+.ai-overview-fallback::after { content:""; position:absolute; right:-45px; bottom:-100px; width:260px; height:260px; border:30px solid rgba(245,185,0,.2); border-radius:50%; }
+.ai-visual-caption { position:absolute; right:14px; bottom:14px; left:14px; z-index:2; display:flex; align-items:center; gap:11px; padding:11px 13px; border:1px solid rgba(255,255,255,.7); border-radius:10px; background:rgba(255,255,255,.94); box-shadow:0 7px 22px rgba(3,19,41,.1); backdrop-filter:blur(8px); }
+.ai-caption-icon { width:40px; height:40px; display:grid; place-items:center; color:var(--ai-navy); background:var(--ai-soft-gold); border-radius:9px; }
+.ai-visual-caption strong,.ai-visual-caption small { display:block; }
+.ai-visual-caption strong { color:var(--ai-navy); font-size:13px; }
+.ai-visual-caption small { margin-top:3px; color:var(--ai-muted); font-size:12px; }
+.ai-overview-copy h2 { margin:10px 0 12px; font-size:clamp(28px,3.1vw,39px); }
+.ai-overview-copy>p { margin:0 0 15px; color:var(--ai-muted); font-size:13px; line-height:1.75; }
+.ai-check-list { display:grid; gap:9px; margin:0; padding:0; list-style:none; }
+.ai-check-list li { display:flex; align-items:flex-start; gap:9px; color:var(--ai-text); font-size:12px; font-weight:700; line-height:1.5; }
+.ai-check-list svg { flex:0 0 17px; width:17px; height:17px; color:#e0a400; }
+
+/* Feature grids */
+.ai-features { background:var(--ai-cloud); border-block:1px solid var(--ai-border); }
+.ai-inventory { background:#fff; }
+.ai-feature-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:10px; }
+.ai-feature-card { position:relative; min-height:105px; display:flex; align-items:center; gap:12px; padding:14px; overflow:hidden; border:1px solid var(--ai-border); border-radius:12px; background:#fff; transition:.25s ease; }
+.ai-feature-card:hover { transform:translateY(-3px); border-color:rgba(245,185,0,.8); box-shadow:0 10px 24px rgba(7,27,54,.07); }
+.ai-feature-icon { flex:0 0 39px; width:39px; height:39px; display:grid; place-items:center; color:var(--ai-navy); }
+.ai-feature-icon svg { width:28px; height:28px; stroke-width:1.8; }
+.ai-feature-copy h3 { margin:0 0 5px; color:var(--ai-navy); font-size:12px; font-weight:800; line-height:1.4; }
+.ai-feature-copy p { margin:0; color:var(--ai-muted); font-size:12px; line-height:1.45; }
+.ai-feature-index { position:absolute; top:7px; right:9px; color:#d6dbe3; font-size:12px; font-weight:800; }
+
+/* Benefits */
+.ai-benefits { background:var(--ai-cloud); border-block:1px solid var(--ai-border); }
+.ai-benefits-layout { display:grid; grid-template-columns:.72fr 1.5fr; align-items:center; gap:28px; }
+.ai-benefits-intro h2 { margin:10px 0; font-size:clamp(27px,3vw,35px); }
+.ai-benefits-intro>p { margin:0; color:var(--ai-muted); font-size:13px; line-height:1.65; }
+.ai-benefit-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:10px; }
+.ai-benefit-card { min-height:96px; display:flex; align-items:flex-start; gap:11px; padding:14px; border:1px solid #f1e5c5; border-radius:12px; background:#fffbf0; transition:.25s ease; }
+.ai-benefit-card:hover { transform:translateY(-3px); border-color:var(--ai-gold); }
+.ai-benefit-icon { flex:0 0 38px; width:38px; height:38px; display:grid; place-items:center; color:#c58c00; background:var(--ai-soft-gold); border-radius:10px; }
+.ai-benefit-icon svg { width:22px; height:22px; }
+.ai-benefit-card h3 { margin:1px 0 5px; color:var(--ai-navy); font-size:12px; font-weight:800; line-height:1.4; }
+.ai-benefit-card p { margin:0; color:var(--ai-muted); font-size:12px; line-height:1.5; }
+
+/* Industries */
+.ai-industries { background:#fff; }
+.ai-industries-layout { display:grid; grid-template-columns:.72fr 1.55fr; align-items:center; gap:28px; }
+.ai-industries-intro h2 { margin:10px 0; font-size:clamp(27px,3vw,35px); }
+.ai-industries-intro>p { margin:0; color:var(--ai-muted); font-size:13px; line-height:1.65; }
+.ai-industry-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:10px; }
+.ai-industry-card { overflow:hidden; border:1px solid var(--ai-border); border-radius:12px; background:#fff; transition:.25s ease; }
+.ai-industry-card:hover { transform:translateY(-4px); border-color:var(--ai-gold); box-shadow:0 10px 22px rgba(7,27,54,.08); }
+.ai-industry-icon { min-height:100px; display:grid; place-items:center; color:#c58c00; background:linear-gradient(135deg,#fff8e7,#f5f7fb); }
+.ai-industry-icon svg { width:42px; height:42px; stroke-width:1.5; }
+.ai-industry-copy { min-height:83px; padding:12px 9px; text-align:center; }
+.ai-industry-copy h3 { margin:0 0 5px; color:var(--ai-navy); font-size:12px; font-weight:800; }
+.ai-industry-copy p { margin:0; color:var(--ai-muted); font-size:12px; line-height:1.4; }
+
+/* FAQ */
+.ai-faq { background:#fff; }
+.ai-faq-layout { display:grid; grid-template-columns:.8fr 1.2fr; align-items:start; gap:35px; }
+.ai-faq-intro h2 { margin:10px 0; font-size:clamp(27px,3vw,36px); }
+.ai-faq-intro>p { margin:0; color:var(--ai-muted); font-size:13px; line-height:1.65; }
+.ai-faq-list { display:grid; gap:8px; }
+.ai-faq-item { overflow:hidden; border:1px solid #dce2eb; border-radius:9px; background:#fff; transition:.2s ease; }
+.ai-faq-item.is-open { border-color:rgba(245,185,0,.8); box-shadow:0 6px 18px rgba(7,27,54,.05); }
+.ai-faq-question { width:100%; min-height:45px; display:flex; align-items:center; justify-content:space-between; gap:12px; padding:11px 14px; border:0; color:var(--ai-navy); background:transparent; text-align:left; font-family:"Manrope",sans-serif; font-size:12px; font-weight:800; cursor:pointer; }
+.ai-faq-question svg { flex:0 0 18px; color:var(--ai-gold-dark); transition:transform .2s ease; }
+.ai-faq-item.is-open .ai-faq-question svg { transform:rotate(180deg); }
+.ai-faq-answer { padding:0 14px 13px; color:var(--ai-muted); font-size:12px; line-height:1.65; }
+
+/* CTA */
+.ai-final-cta { padding:0 0 25px; background:#fff; }
+.ai-final-cta-box { position:relative; min-height:205px; display:grid; grid-template-columns:1fr .9fr; align-items:center; gap:25px; overflow:hidden; padding:28px 34px; border-radius:16px; color:#fff;
+  background:linear-gradient(90deg,rgba(3,19,41,.99) 0%,rgba(7,27,54,.96) 52%,rgba(7,27,54,.5) 100%),url("/images/products/accounting-inventory-cta.webp") center right/cover no-repeat,var(--ai-deep); }
+.ai-final-cta-copy,.ai-final-cta-action { position:relative; z-index:2; }
+.ai-final-cta h2 { max-width:520px; margin:10px 0 0; color:#fff; font-size:clamp(27px,3.2vw,39px); }
+.ai-final-cta h2 span { display:block; color:var(--ai-gold); }
+.ai-final-cta-action { max-width:390px; }
+.ai-final-cta-action>p { margin:0 0 16px; color:rgba(255,255,255,.85); font-size:12px; line-height:1.7; }
+.ai-cta-decoration { position:absolute; right:7%; bottom:-30px; color:rgba(245,185,0,.16); }
+.ai-cta-decoration svg { width:190px; height:190px; stroke-width:.8; }
+
+/* Responsive */
+@media(max-width:1050px) {
+  .ai-feature-grid { grid-template-columns:repeat(3,1fr); }
+  .ai-benefits-layout,.ai-industries-layout { grid-template-columns:1fr; }
+  .ai-industry-grid { max-width:850px; width:100%; }
+}
+@media(max-width:760px) {
+  .ai-container { width:calc(100% - 32px); }
+  .ai-section { padding-block:22px; }
+  .ai-hero { min-height:430px; background:linear-gradient(90deg,rgba(3,19,41,.97),rgba(3,19,41,.76)),url("/images/products/accounting-inventory-hero.webp") center/cover no-repeat,var(--ai-deep); }
+  .ai-hero h1 { font-size:clamp(34px,7.8vw,46px); }
+  .ai-hero-copy>p { font-size:13px; }
+  .ai-highlights-grid { grid-template-columns:repeat(2,1fr); }
+  .ai-highlight { min-height:78px; padding:11px 8px; border-bottom:1px solid var(--ai-border); }
+  .ai-highlight:nth-child(2) { border-right:0; }
+  .ai-highlight:nth-child(n+3) { border-bottom:0; }
+  .ai-highlight-icon { flex-basis:35px; width:35px; }
+  .ai-highlight-icon svg { width:27px; height:27px; }
+  .ai-highlight h3 { font-size:12px; }
+  .ai-overview-grid,.ai-benefits-layout,.ai-industries-layout,.ai-faq-layout { grid-template-columns:1fr; gap:22px; }
+  .ai-overview-visual { min-height:260px; }
+  .ai-feature-grid { grid-template-columns:repeat(2,1fr); }
+  .ai-industry-grid { grid-template-columns:repeat(2,1fr); }
+  .ai-final-cta-box { grid-template-columns:1fr; gap:18px; padding:25px 22px; }
+  .ai-cta-decoration { right:-30px; opacity:.6; }
+}
+@media(max-width:480px) {
+  .ai-container { width:calc(100% - 28px); }
+  .ai-hero { min-height:445px; }
+  .ai-breadcrumb { margin-bottom:24px; }
+  .ai-hero h1 { font-size:33px; }
+  .ai-hero-actions { flex-direction:column; align-items:stretch; }
+  .ai-hero-actions .ai-button { width:100%; }
+  .ai-section-heading h2,.ai-overview-copy h2,.ai-benefits-intro h2,.ai-industries-intro h2,.ai-faq-intro h2 { font-size:28px; }
+  .ai-feature-grid,.ai-benefit-grid { grid-template-columns:1fr; }
+  .ai-feature-card { min-height:88px; }
+  .ai-final-cta-box { padding:23px 18px; }
+  .ai-final-cta h2 { font-size:29px; }
+  .ai-final-cta-action .ai-button { width:100%; }
+}

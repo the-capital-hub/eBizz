@@ -1,0 +1,196 @@
+/* eBizz eCommerce Solutions | Corporate Royal Gold */
+.ecom-page {
+  --ecom-navy:#071b36; --ecom-deep:#031329; --ecom-blue:#123c70;
+  --ecom-gold:#f5b900; --ecom-gold-dark:#c58c00; --ecom-soft-gold:#fff4d6;
+  --ecom-white:#fff; --ecom-cloud:#f7f9fc; --ecom-text:#202b3c;
+  --ecom-muted:#657185; --ecom-border:#e4e8ef;
+  width:100%; overflow:hidden; color:var(--ecom-text); background:#fff;
+  font-family:"Manrope",sans-serif;
+}
+.ecom-page *, .ecom-page *::before, .ecom-page *::after { box-sizing:border-box; }
+.ecom-page a { text-decoration:none; }
+.ecom-container { width:min(1200px,calc(100% - 48px)); margin-inline:auto; }
+.ecom-section { padding-block:24px; }
+.ecom-section-label { display:inline-flex; align-items:center; gap:9px; color:var(--ecom-gold-dark); font-size:12px; font-weight:800; letter-spacing:1.2px; }
+.ecom-section-label::before { content:""; width:24px; height:2px; background:var(--ecom-gold); }
+.ecom-section-heading { max-width:800px; margin:0 auto 24px; text-align:center; }
+.ecom-section-heading h2,.ecom-overview-copy h2,.ecom-benefits-intro h2,.ecom-industries-intro h2,.ecom-workflow-intro h2,.ecom-faq-intro h2,.ecom-final-cta h2 {
+  margin:10px 0; color:var(--ecom-navy); font-family:"Playfair Display",serif;
+  font-size:clamp(28px,3.3vw,40px); font-weight:700; line-height:1.15;
+}
+.ecom-section-heading h2 span,.ecom-overview-copy h2 span,.ecom-benefits-intro h2 span,.ecom-industries-intro h2 span,.ecom-workflow-intro h2 span,.ecom-faq-intro h2 span { color:var(--ecom-gold-dark); }
+.ecom-section-heading>p { max-width:680px; margin:0 auto; color:var(--ecom-muted); font-size:13px; line-height:1.7; }
+.ecom-button { min-height:44px; display:inline-flex; align-items:center; justify-content:center; gap:9px; padding:11px 18px; border:1px solid transparent; border-radius:8px; font-family:"Manrope",sans-serif; font-size:13px; font-weight:800; transition:.25s ease; }
+.ecom-button-gold { color:var(--ecom-deep); background:var(--ecom-gold); box-shadow:0 7px 18px rgba(245,185,0,.16); }
+.ecom-button-gold:hover { color:var(--ecom-deep); background:#ffd044; transform:translateY(-2px); }
+.ecom-button-outline { color:#fff; border-color:rgba(255,255,255,.7); background:rgba(3,19,41,.12); }
+.ecom-button-outline:hover { color:var(--ecom-deep); border-color:var(--ecom-gold); background:var(--ecom-gold); }
+
+/* Hero */
+.ecom-hero { position:relative; min-height:370px; display:flex; align-items:center; isolation:isolate; color:#fff;
+  background:linear-gradient(90deg,rgba(3,19,41,.99) 0%,rgba(3,19,41,.96) 35%,rgba(3,19,41,.62) 58%,rgba(3,19,41,.04) 100%),url("/images/products/ecommerce-hero.webp") center right/cover no-repeat,var(--ecom-deep); }
+.ecom-hero-overlay { position:absolute; inset:0; z-index:-1; background:linear-gradient(0deg,rgba(3,19,41,.12),transparent 45%); }
+.ecom-hero-inner { position:relative; z-index:1; padding-block:20px 34px; }
+.ecom-breadcrumb { display:flex; align-items:center; flex-wrap:wrap; gap:7px; margin-bottom:26px; color:rgba(255,255,255,.76); font-size:12px; }
+.ecom-breadcrumb a { color:rgba(255,255,255,.76); }
+.ecom-breadcrumb a:hover,.ecom-breadcrumb span { color:var(--ecom-gold); }
+.ecom-hero-copy { max-width:620px; }
+.ecom-eyebrow { display:flex; align-items:center; gap:9px; margin-bottom:10px; color:var(--ecom-gold); font-size:12px; font-weight:800; letter-spacing:1.2px; }
+.ecom-eyebrow span { width:22px; height:2px; background:var(--ecom-gold); }
+.ecom-hero h1 { margin:0 0 14px; color:#fff; font-family:"Playfair Display",serif; font-size:clamp(36px,4.7vw,55px); line-height:1.05; font-weight:700; }
+.ecom-hero h1 strong { display:block; color:var(--ecom-gold); font-weight:700; }
+.ecom-hero-copy>p { max-width:490px; margin:0; color:rgba(255,255,255,.9); font-size:14px; line-height:1.7; }
+.ecom-hero-actions { display:flex; flex-wrap:wrap; gap:11px; margin-top:20px; }
+.ecom-gold-wave { position:absolute; right:0; bottom:0; left:0; height:9px; background:linear-gradient(90deg,transparent,var(--ecom-gold),#fff0a8,var(--ecom-gold),transparent); clip-path:polygon(0 0,16% 100%,45% 0,70% 100%,100% 0,100% 100%,0 100%); }
+
+/* Highlights */
+.ecom-highlights { background:#fff; border-bottom:1px solid var(--ecom-border); }
+.ecom-highlights-grid { display:grid; grid-template-columns:repeat(5,1fr); }
+.ecom-highlight { min-height:88px; display:flex; align-items:center; gap:11px; padding:12px 12px; border-right:1px solid var(--ecom-border); }
+.ecom-highlight:last-child { border-right:0; }
+.ecom-highlight-icon { flex:0 0 39px; width:39px; height:39px; display:grid; place-items:center; color:#d69b00; }
+.ecom-highlight-icon svg { width:30px; height:30px; stroke-width:1.7; }
+.ecom-highlight h3 { margin:0 0 4px; color:var(--ecom-navy); font-size:12px; font-weight:800; line-height:1.35; }
+.ecom-highlight p { margin:0; color:var(--ecom-muted); font-size:12px; line-height:1.4; }
+
+/* Overview */
+.ecom-overview { background:#fff; }
+.ecom-overview-grid { display:grid; grid-template-columns:1.03fr .97fr; align-items:center; gap:34px; }
+.ecom-overview-visual { position:relative; min-height:270px; overflow:hidden; border:1px solid var(--ecom-border); border-radius:15px; background:radial-gradient(circle at 20% 20%,#fff5d9,transparent 45%),linear-gradient(135deg,#e8edf4,#f8f9fc); }
+.ecom-overview-visual>img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+.ecom-overview-fallback::before { content:"eBizz eCOMMERCE"; position:absolute; top:28px; left:25px; color:rgba(7,27,54,.13); font-size:clamp(27px,3.5vw,43px); font-weight:900; letter-spacing:1px; }
+.ecom-overview-fallback::after { content:""; position:absolute; right:-45px; bottom:-100px; width:260px; height:260px; border:30px solid rgba(245,185,0,.2); border-radius:50%; }
+.ecom-visual-caption { position:absolute; right:14px; bottom:14px; left:14px; z-index:2; display:flex; align-items:center; gap:11px; padding:11px 13px; border:1px solid rgba(255,255,255,.7); border-radius:10px; background:rgba(255,255,255,.94); box-shadow:0 7px 22px rgba(3,19,41,.1); backdrop-filter:blur(8px); }
+.ecom-caption-icon { width:40px; height:40px; display:grid; place-items:center; color:var(--ecom-navy); background:var(--ecom-soft-gold); border-radius:9px; }
+.ecom-visual-caption strong,.ecom-visual-caption small { display:block; }
+.ecom-visual-caption strong { color:var(--ecom-navy); font-size:13px; }
+.ecom-visual-caption small { margin-top:3px; color:var(--ecom-muted); font-size:12px; }
+.ecom-overview-copy h2 { margin:10px 0 12px; font-size:clamp(28px,3.1vw,39px); }
+.ecom-overview-copy>p { margin:0 0 15px; color:var(--ecom-muted); font-size:13px; line-height:1.75; }
+.ecom-check-list { display:grid; gap:9px; margin:0; padding:0; list-style:none; }
+.ecom-check-list li { display:flex; align-items:flex-start; gap:9px; color:var(--ecom-text); font-size:12px; font-weight:700; line-height:1.5; }
+.ecom-check-list svg { flex:0 0 17px; width:17px; height:17px; color:#e0a400; }
+
+/* Features */
+.ecom-features { background:var(--ecom-cloud); border-block:1px solid var(--ecom-border); }
+.ecom-feature-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:10px; }
+.ecom-feature-card { position:relative; min-height:106px; display:flex; align-items:center; gap:12px; padding:14px; overflow:hidden; border:1px solid var(--ecom-border); border-radius:12px; background:#fff; transition:.25s ease; }
+.ecom-feature-card:hover { transform:translateY(-3px); border-color:rgba(245,185,0,.8); box-shadow:0 10px 24px rgba(7,27,54,.07); }
+.ecom-feature-icon { flex:0 0 39px; width:39px; height:39px; display:grid; place-items:center; color:var(--ecom-navy); }
+.ecom-feature-icon svg { width:28px; height:28px; stroke-width:1.8; }
+.ecom-feature-copy h3 { margin:0 0 5px; color:var(--ecom-navy); font-size:12px; font-weight:800; line-height:1.4; }
+.ecom-feature-copy p { margin:0; color:var(--ecom-muted); font-size:12px; line-height:1.45; }
+.ecom-feature-index { position:absolute; top:7px; right:9px; color:#d6dbe3; font-size:12px; font-weight:800; }
+
+/* Benefits */
+.ecom-benefits { background:#fff; }
+.ecom-benefits-layout { display:grid; grid-template-columns:.75fr 1.45fr; align-items:center; gap:28px; }
+.ecom-benefits-intro h2 { margin:10px 0; font-size:clamp(27px,3vw,35px); }
+.ecom-benefits-intro>p { margin:0; color:var(--ecom-muted); font-size:13px; line-height:1.65; }
+.ecom-benefit-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:10px; }
+.ecom-benefit-card { min-height:90px; display:flex; align-items:flex-start; gap:11px; padding:13px; border:1px solid var(--ecom-border); border-radius:11px; background:#fff; transition:.25s ease; }
+.ecom-benefit-card:last-child { grid-column:1/-1; }
+.ecom-benefit-card:hover { transform:translateY(-3px); border-color:var(--ecom-gold); }
+.ecom-benefit-icon { flex:0 0 36px; width:36px; height:36px; display:grid; place-items:center; color:#c58c00; background:var(--ecom-soft-gold); border-radius:9px; }
+.ecom-benefit-icon svg { width:21px; height:21px; }
+.ecom-benefit-card h3 { margin:1px 0 5px; color:var(--ecom-navy); font-size:12px; font-weight:800; line-height:1.4; }
+.ecom-benefit-card p { margin:0; color:var(--ecom-muted); font-size:12px; line-height:1.5; }
+
+/* Industries */
+.ecom-industries { background:var(--ecom-cloud); border-block:1px solid var(--ecom-border); }
+.ecom-industries-layout { display:grid; grid-template-columns:.72fr 1.55fr; align-items:center; gap:28px; }
+.ecom-industries-intro h2 { margin:10px 0; font-size:clamp(27px,3vw,35px); }
+.ecom-industries-intro>p { margin:0; color:var(--ecom-muted); font-size:13px; line-height:1.65; }
+.ecom-industry-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:10px; }
+.ecom-industry-card { overflow:hidden; border:1px solid var(--ecom-border); border-radius:12px; background:#fff; transition:.25s ease; }
+.ecom-industry-card:hover { transform:translateY(-4px); border-color:var(--ecom-gold); box-shadow:0 10px 22px rgba(7,27,54,.08); }
+.ecom-industry-icon { min-height:100px; display:grid; place-items:center; color:#c58c00; background:linear-gradient(135deg,#fff8e7,#f5f7fb); }
+.ecom-industry-icon svg { width:42px; height:42px; stroke-width:1.5; }
+.ecom-industry-copy { min-height:82px; padding:12px 9px; text-align:center; }
+.ecom-industry-copy h3 { margin:0 0 5px; color:var(--ecom-navy); font-size:12px; font-weight:800; }
+.ecom-industry-copy p { margin:0; color:var(--ecom-muted); font-size:12px; line-height:1.4; }
+
+/* Workflow */
+.ecom-workflow { background:#fff; }
+.ecom-workflow-layout { display:grid; grid-template-columns:.72fr 1.65fr; align-items:center; gap:26px; }
+.ecom-workflow-intro h2 { margin:10px 0; font-size:clamp(27px,3vw,35px); }
+.ecom-workflow-intro>p { margin:0; color:var(--ecom-muted); font-size:12px; line-height:1.65; }
+.ecom-workflow-steps { display:grid; grid-template-columns:1fr auto 1fr auto 1fr auto 1fr auto 1fr; align-items:center; gap:6px; }
+.ecom-workflow-step { min-height:137px; display:flex; flex-direction:column; align-items:center; justify-content:center; padding:11px 7px; text-align:center; border:1px solid #f1e5c5; border-radius:12px; background:#fffbf0; }
+.ecom-workflow-icon { width:43px; height:43px; display:grid; place-items:center; margin-bottom:8px; color:#d49a00; background:var(--ecom-soft-gold); border-radius:11px; }
+.ecom-workflow-icon svg { width:24px; height:24px; }
+.ecom-workflow-step h3 { margin:0 0 5px; color:var(--ecom-navy); font-size:12px; font-weight:800; line-height:1.35; }
+.ecom-workflow-step p { margin:0; color:var(--ecom-muted); font-size:12px; line-height:1.4; }
+.ecom-workflow-arrow { color:#d69b00; }
+
+/* FAQ */
+.ecom-faq { background:#fff; }
+.ecom-faq-layout { display:grid; grid-template-columns:.8fr 1.2fr; align-items:start; gap:35px; }
+.ecom-faq-intro h2 { margin:10px 0; font-size:clamp(27px,3vw,36px); }
+.ecom-faq-intro>p { margin:0; color:var(--ecom-muted); font-size:13px; line-height:1.65; }
+.ecom-faq-list { display:grid; gap:8px; }
+.ecom-faq-item { overflow:hidden; border:1px solid #dce2eb; border-radius:9px; background:#fff; transition:.2s ease; }
+.ecom-faq-item.is-open { border-color:rgba(245,185,0,.8); box-shadow:0 6px 18px rgba(7,27,54,.05); }
+.ecom-faq-question { width:100%; min-height:45px; display:flex; align-items:center; justify-content:space-between; gap:12px; padding:11px 14px; border:0; color:var(--ecom-navy); background:transparent; text-align:left; font-family:"Manrope",sans-serif; font-size:12px; font-weight:800; cursor:pointer; }
+.ecom-faq-question svg { flex:0 0 18px; color:var(--ecom-gold-dark); transition:transform .2s ease; }
+.ecom-faq-item.is-open .ecom-faq-question svg { transform:rotate(180deg); }
+.ecom-faq-answer { padding:0 14px 13px; color:var(--ecom-muted); font-size:12px; line-height:1.65; }
+
+/* CTA */
+.ecom-final-cta { padding:0 0 25px; background:#fff; }
+.ecom-final-cta-box { position:relative; min-height:205px; display:grid; grid-template-columns:1fr .9fr; align-items:center; gap:25px; overflow:hidden; padding:28px 34px; border-radius:16px; color:#fff;
+  background:linear-gradient(90deg,rgba(3,19,41,.99) 0%,rgba(7,27,54,.96) 52%,rgba(7,27,54,.5) 100%),url("/images/products/ecommerce-cta.webp") center right/cover no-repeat,var(--ecom-deep); }
+.ecom-final-cta-copy,.ecom-final-cta-action { position:relative; z-index:2; }
+.ecom-final-cta h2 { max-width:520px; margin:10px 0 0; color:#fff; font-size:clamp(27px,3.2vw,39px); }
+.ecom-final-cta h2 span { display:block; color:var(--ecom-gold); }
+.ecom-final-cta-action { max-width:390px; }
+.ecom-final-cta-action>p { margin:0 0 16px; color:rgba(255,255,255,.85); font-size:12px; line-height:1.7; }
+.ecom-cta-decoration { position:absolute; right:7%; bottom:-30px; color:rgba(245,185,0,.16); }
+.ecom-cta-decoration svg { width:190px; height:190px; stroke-width:.8; }
+
+/* Responsive */
+@media(max-width:1100px) {
+  .ecom-highlights-grid { grid-template-columns:repeat(3,1fr); }
+  .ecom-highlight:nth-child(3) { border-right:0; }
+  .ecom-feature-grid { grid-template-columns:repeat(3,1fr); }
+  .ecom-benefits-layout,.ecom-industries-layout,.ecom-workflow-layout { grid-template-columns:1fr; }
+  .ecom-workflow-steps { max-width:950px; width:100%; margin-inline:auto; }
+}
+@media(max-width:760px) {
+  .ecom-container { width:calc(100% - 32px); }
+  .ecom-section { padding-block:22px; }
+  .ecom-hero { min-height:430px; background:linear-gradient(90deg,rgba(3,19,41,.97),rgba(3,19,41,.76)),url("/images/products/ecommerce-hero.webp") center/cover no-repeat,var(--ecom-deep); }
+  .ecom-hero h1 { font-size:clamp(35px,8vw,47px); }
+  .ecom-hero-copy>p { font-size:13px; }
+  .ecom-highlights-grid { grid-template-columns:repeat(2,1fr); }
+  .ecom-highlight { min-height:78px; padding:11px 8px; border-bottom:1px solid var(--ecom-border); }
+  .ecom-highlight:nth-child(2n) { border-right:0; }
+  .ecom-highlight:last-child { border-bottom:0; }
+  .ecom-highlight-icon { flex-basis:35px; width:35px; }
+  .ecom-highlight-icon svg { width:27px; height:27px; }
+  .ecom-highlight h3 { font-size:12px; }
+  .ecom-overview-grid,.ecom-benefits-layout,.ecom-industries-layout,.ecom-workflow-layout,.ecom-faq-layout { grid-template-columns:1fr; gap:22px; }
+  .ecom-overview-visual { min-height:260px; }
+  .ecom-feature-grid { grid-template-columns:repeat(2,1fr); }
+  .ecom-industry-grid { grid-template-columns:repeat(2,1fr); }
+  .ecom-workflow-steps { grid-template-columns:repeat(5,1fr); gap:6px; }
+  .ecom-workflow-arrow { display:none; }
+  .ecom-final-cta-box { grid-template-columns:1fr; gap:18px; padding:25px 22px; }
+  .ecom-cta-decoration { right:-30px; opacity:.6; }
+}
+@media(max-width:520px) {
+  .ecom-container { width:calc(100% - 28px); }
+  .ecom-hero { min-height:445px; }
+  .ecom-breadcrumb { margin-bottom:24px; }
+  .ecom-hero h1 { font-size:34px; }
+  .ecom-hero-actions { flex-direction:column; align-items:stretch; }
+  .ecom-hero-actions .ecom-button { width:100%; }
+  .ecom-section-heading h2,.ecom-overview-copy h2,.ecom-benefits-intro h2,.ecom-industries-intro h2,.ecom-workflow-intro h2,.ecom-faq-intro h2 { font-size:28px; }
+  .ecom-feature-grid,.ecom-benefit-grid { grid-template-columns:1fr; }
+  .ecom-feature-card { min-height:88px; }
+  .ecom-benefit-card:last-child { grid-column:auto; }
+  .ecom-workflow-steps { grid-template-columns:repeat(2,1fr); }
+  .ecom-final-cta-box { padding:23px 18px; }
+  .ecom-final-cta h2 { font-size:29px; }
+  .ecom-final-cta-action .ecom-button { width:100%; }
+}
